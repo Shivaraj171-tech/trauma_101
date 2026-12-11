@@ -1,0 +1,138 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <filter id="fTex" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/>
+   <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0" result="na"/>
+   <feComposite in="na" in2="SourceAlpha" operator="in" result="nm"/>
+   <feBlend in="SourceGraphic" in2="nm" mode="multiply"/>
+  </filter>
+  <filter id="fSh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#2a0a08" flood-opacity=".45"/></filter>
+  <filter id="fSoft"><feGaussianBlur stdDeviation="3"/></filter>
+  <radialGradient id="gSkin" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#f7d6bd"/><stop offset=".7" stop-color="#e9b896"/><stop offset="1" stop-color="#cf9470"/></radialGradient>
+  <linearGradient id="gSkinL" x1="0" x2="1"><stop offset="0" stop-color="#c98b67"/><stop offset=".35" stop-color="#f2cbae"/><stop offset=".7" stop-color="#ecbf9f"/><stop offset="1" stop-color="#c48461"/></linearGradient>
+  <radialGradient id="gCav" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#6b2424"/><stop offset="1" stop-color="#2f0b0b"/></radialGradient>
+  <radialGradient id="gLung" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#f6c2c4"/><stop offset=".6" stop-color="#d98d93"/><stop offset="1" stop-color="#a95a63"/></radialGradient>
+  <radialGradient id="gHeart" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#e0574f"/><stop offset=".6" stop-color="#b02a2a"/><stop offset="1" stop-color="#6e1414"/></radialGradient>
+  <linearGradient id="gAorta" x1="0" x2="1"><stop offset="0" stop-color="#d9564e"/><stop offset=".5" stop-color="#f08a7f"/><stop offset="1" stop-color="#a8302b"/></linearGradient>
+  <linearGradient id="gVena" x1="0" x2="1"><stop offset="0" stop-color="#3c4f9a"/><stop offset=".5" stop-color="#6f83c8"/><stop offset="1" stop-color="#2d3c7c"/></linearGradient>
+  <radialGradient id="gLiver" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#b9503c"/><stop offset=".6" stop-color="#8a2f23"/><stop offset="1" stop-color="#561811"/></radialGradient>
+  <radialGradient id="gGB" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#9ac26a"/><stop offset="1" stop-color="#4d7a2b"/></radialGradient>
+  <radialGradient id="gStom" cx=".4" cy=".35" r=".85"><stop offset="0" stop-color="#f2b3a3"/><stop offset=".6" stop-color="#d9877a"/><stop offset="1" stop-color="#a5574b"/></radialGradient>
+  <radialGradient id="gSpleen" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="#9a4f7c"/><stop offset="1" stop-color="#4b1d3f"/></radialGradient>
+  <radialGradient id="gKid" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="#b8584a"/><stop offset="1" stop-color="#6b2a21"/></radialGradient>
+  <linearGradient id="gCol" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e7b79a"/><stop offset="1" stop-color="#b87a5e"/></linearGradient>
+  <radialGradient id="gBlad" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f7e1c4"/><stop offset=".7" stop-color="#e0b28a"/><stop offset="1" stop-color="#b98460"/></radialGradient>
+  <linearGradient id="gBone" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fbf5ea"/><stop offset="1" stop-color="#ddd0b8"/></linearGradient>
+  <linearGradient id="gDia" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c25b4e"/><stop offset="1" stop-color="#8c3329"/></linearGradient>
+
+  <symbol id="anat" viewBox="0 0 360 420">
+   <!-- arms -->
+   <path d="M66 70 Q34 78 30 124 L18 300 Q16 334 32 338 Q48 340 50 304 L64 168 Z" fill="url(#gSkinL)" stroke="#a8704f" stroke-width="1.2"/>
+   <path d="M294 70 Q326 78 330 124 L342 300 Q344 334 328 338 Q312 340 310 304 L296 168 Z" fill="url(#gSkinL)" stroke="#a8704f" stroke-width="1.2"/>
+   <path d="M40 120 Q50 100 66 96 M320 120 Q310 100 294 96" stroke="#b67b58" fill="none" opacity=".6"/>
+   <!-- torso -->
+   <path d="M150 0 L210 0 L212 30 Q252 40 292 64 Q308 90 302 130 L294 204 Q286 252 290 292 Q302 342 288 420 L72 420 Q58 342 70 292 Q74 252 66 204 L58 130 Q52 90 68 64 Q108 40 148 30 Z" fill="url(#gSkinL)" stroke="#a8704f" stroke-width="1.6"/>
+   <path d="M150 0 L210 0 L212 30 Q180 42 148 30 Z" fill="#e7b493"/>
+   <path d="M156 22 Q180 30 204 22" stroke="#b67b58" fill="none" opacity=".6"/>
+   <!-- clavicles -->
+   <path d="M174 44 Q130 36 86 52 M186 44 Q230 36 274 52" stroke="#d9b08f" stroke-width="7" fill="none" stroke-linecap="round"/>
+   <path d="M174 44 Q130 36 86 52 M186 44 Q230 36 274 52" stroke="#f3d4bb" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <!-- cut-away window: layered edge -->
+   <path id="win" d="M96 60 Q180 44 264 60 Q286 120 284 200 Q280 260 286 310 Q290 362 272 402 L88 402 Q70 362 74 310 Q80 260 76 200 Q74 120 96 60 Z" fill="#f3d27e" stroke="#f3d27e" stroke-width="9"/>
+   <path d="M96 60 Q180 44 264 60 Q286 120 284 200 Q280 260 286 310 Q290 362 272 402 L88 402 Q70 362 74 310 Q80 260 76 200 Q74 120 96 60 Z" fill="url(#gCav)" stroke="#b5433a" stroke-width="4"/>
+   <!-- trachea -->
+   <rect x="173" y="44" width="14" height="40" rx="6" fill="#e9d7cf" stroke="#b99a8e"/>
+   <g stroke="#c9b0a6" stroke-width="1.5"><path d="M174 50 H186 M174 56 H186 M174 62 H186 M174 68 H186 M174 74 H186"/></g>
+   <!-- lungs -->
+   <g filter="url(#fSh)">
+    <path d="M168 70 Q126 62 102 96 Q84 134 86 192 Q114 186 140 188 Q164 190 172 182 Q160 150 168 118 Q172 92 168 70 Z" fill="url(#gLung)" filter="url(#fTex)"/>
+    <path d="M192 70 Q234 62 258 96 Q276 134 274 192 Q246 186 222 192 Q236 172 228 150 Q214 136 198 128 Q190 98 192 70 Z" fill="url(#gLung)" filter="url(#fTex)"/>
+   </g>
+   <g stroke="#9b4b54" fill="none" opacity=".55" stroke-width="1.3"><path d="M96 132 Q128 128 164 116"/><path d="M90 160 Q124 150 150 172"/><path d="M262 120 Q236 132 212 140"/></g>
+   <!-- great vessels -->
+   <path d="M196 120 Q192 92 204 80 Q222 70 236 86 Q240 96 232 104" stroke="url(#gAorta)" stroke-width="12" fill="none" stroke-linecap="round"/>
+   <path d="M210 76 L208 58 M220 74 L222 56 M230 82 L238 66" stroke="#d9564e" stroke-width="5" stroke-linecap="round"/>
+   <path d="M184 124 Q182 96 186 78" stroke="url(#gVena)" stroke-width="11" fill="none" stroke-linecap="round"/>
+   <path d="M210 124 Q204 106 196 100" stroke="#7a86c2" stroke-width="10" fill="none" stroke-linecap="round"/>
+   <!-- heart -->
+   <g filter="url(#fSh)">
+    <path d="M178 130 Q170 112 188 106 Q206 100 222 112 Q246 126 242 156 Q236 182 208 192 Q186 196 176 180 Q164 160 178 130 Z" fill="url(#gHeart)" filter="url(#fTex)"/>
+   </g>
+   <path d="M190 112 Q214 140 206 190" stroke="#f1d38c" stroke-width="4" fill="none" opacity=".85"/>
+   <path d="M190 112 Q214 140 206 190" stroke="#c0322c" stroke-width="1.4" fill="none"/>
+   <path d="M182 136 Q196 150 214 178 M226 122 Q232 146 224 172" stroke="#8a1a1a" stroke-width="1" fill="none" opacity=".7"/>
+   <ellipse cx="200" cy="124" rx="16" ry="9" fill="#fff" opacity=".12"/>
+   <!-- ribs: cartilage + bone, translucent -->
+   <g fill="none" stroke-linecap="round" opacity=".82">
+    <g stroke="#9c8b72" stroke-width="8.5">
+     <path d="M168 70 Q130 62 104 86"/><path d="M192 70 Q230 62 256 86"/>
+     <path d="M168 88 Q124 80 96 110"/><path d="M192 88 Q236 80 264 110"/>
+     <path d="M168 106 Q120 100 90 136"/><path d="M192 106 Q240 100 270 136"/>
+     <path d="M168 124 Q118 120 86 162"/><path d="M192 124 Q242 120 274 162"/>
+     <path d="M168 142 Q120 142 86 188"/><path d="M192 142 Q240 142 274 188"/>
+     <path d="M168 158 Q124 166 94 208"/><path d="M192 158 Q236 166 266 206"/>
+    </g>
+    <g stroke="url(#gBone)" stroke-width="6">
+     <path d="M168 70 Q130 62 104 86"/><path d="M192 70 Q230 62 256 86"/>
+     <path d="M168 88 Q124 80 96 110"/><path d="M192 88 Q236 80 264 110"/>
+     <path d="M168 106 Q120 100 90 136"/><path d="M192 106 Q240 100 270 136"/>
+     <path d="M168 124 Q118 120 86 162"/><path d="M192 124 Q242 120 274 162"/>
+     <path d="M168 142 Q120 142 86 188"/><path d="M192 142 Q240 142 274 188"/>
+     <path d="M168 158 Q124 166 94 208"/><path d="M192 158 Q236 166 266 206"/>
+    </g>
+    <g stroke="#cfe0e8" stroke-width="5.5" opacity=".95">
+     <path d="M168 70 Q156 68 146 70"/><path d="M192 70 Q204 68 214 70"/>
+     <path d="M168 88 Q154 86 142 88"/><path d="M192 88 Q206 86 218 88"/>
+     <path d="M168 106 Q152 104 138 108"/><path d="M192 106 Q208 104 222 108"/>
+     <path d="M168 124 Q150 124 134 130"/><path d="M192 124 Q210 124 226 130"/>
+     <path d="M168 142 Q150 146 134 156"/><path d="M192 142 Q210 146 226 156"/>
+     <path d="M168 158 Q154 170 140 186"/><path d="M192 158 Q206 170 220 186"/>
+    </g>
+   </g>
+   <!-- sternum + xiphoid -->
+   <path d="M171 60 Q180 56 189 60 L190 168 Q180 174 170 168 Z" fill="url(#gBone)" stroke="#a8977c" stroke-width="1.2"/>
+   <path d="M172 92 H188 M172 120 H188 M172 146 H188" stroke="#c7b79c"/>
+   <path d="M173 168 L180 188 L187 168 Z" fill="#dde8ec" stroke="#a8b4b8"/>
+   <!-- diaphragm -->
+   <path d="M82 202 Q124 170 180 190 Q236 170 278 202 L278 210 Q236 180 180 198 Q124 180 82 210 Z" fill="url(#gDia)" opacity=".9"/>
+   <!-- kidneys (retroperitoneal, seen through) -->
+   <g opacity=".75" filter="url(#fSh)"><path d="M104 238 Q94 258 106 280 Q122 292 128 274 Q120 258 128 242 Q120 228 104 238 Z" fill="url(#gKid)"/><path d="M256 232 Q266 252 252 274 Q236 284 232 268 Q240 252 232 238 Q240 224 256 232 Z" fill="url(#gKid)"/></g>
+   <!-- liver -->
+   <g filter="url(#fSh)">
+    <path d="M78 206 Q120 186 186 196 Q224 200 226 214 Q190 222 160 238 Q126 264 98 260 Q74 242 78 206 Z" fill="url(#gLiver)" filter="url(#fTex)"/>
+   </g>
+   <path d="M176 198 Q168 220 156 238" stroke="#4a140e" stroke-width="1.5" fill="none" opacity=".6"/>
+   <path d="M96 214 Q130 202 170 206" stroke="#fff" stroke-width="4" fill="none" opacity=".18" stroke-linecap="round"/>
+   <path d="M128 248 Q122 236 134 232 Q146 232 142 246 Q138 256 128 248 Z" fill="url(#gGB)"/>
+   <!-- stomach -->
+   <g filter="url(#fSh)"><path d="M206 206 Q238 196 256 214 Q264 240 242 256 Q220 264 204 248 Q216 234 204 222 Z" fill="url(#gStom)" filter="url(#fTex)"/></g>
+   <path d="M214 214 Q236 212 248 230 M212 230 Q230 228 240 244" stroke="#b5675a" fill="none" opacity=".6"/>
+   <!-- spleen -->
+   <g filter="url(#fSh)"><path d="M258 196 Q284 204 282 234 Q272 250 256 240 Q262 222 252 206 Z" fill="url(#gSpleen)" filter="url(#fTex)"/></g>
+   <!-- small bowel (tube loops) -->
+   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M136 268 Q160 258 182 270 Q204 282 226 270 Q240 266 236 286 Q228 300 206 294 Q184 288 166 298 Q142 310 130 296 Q124 282 144 284 Q166 286 182 300 Q198 314 220 310 Q236 306 234 322 Q226 334 204 328 Q182 322 164 330 Q146 336 138 322" stroke="#a9654a" stroke-width="17"/>
+    <path d="M136 268 Q160 258 182 270 Q204 282 226 270 Q240 266 236 286 Q228 300 206 294 Q184 288 166 298 Q142 310 130 296 Q124 282 144 284 Q166 286 182 300 Q198 314 220 310 Q236 306 234 322 Q226 334 204 328 Q182 322 164 330 Q146 336 138 322" stroke="#e7a98e" stroke-width="13"/>
+    <path d="M136 266 Q160 256 182 268 Q204 280 226 268 M144 282 Q166 284 182 298 Q198 312 220 308 M166 296 Q184 286 206 292" stroke="#f8d2c0" stroke-width="3" opacity=".7"/>
+   </g>
+   <!-- large bowel with haustra -->
+   <g filter="url(#fSh)">
+    <path d="M112 330 L112 262 Q114 248 130 250 L234 250 Q252 250 252 266 L252 330" stroke="#9a6448" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112 330 L112 262 Q114 248 130 250 L234 250 Q252 250 252 266 L252 330" stroke="url(#gCol)" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 2"/>
+   </g>
+   <g stroke="#a26c50" stroke-width="1.4" opacity=".8"><path d="M103 276 H121 M103 292 H121 M103 308 H121 M243 280 H261 M243 296 H261 M243 312 H261 M146 241 V259 M166 241 V259 M186 241 V259 M206 241 V259 M226 241 V259"/></g>
+   <!-- pelvis bones -->
+   <g filter="url(#fSh)" opacity=".72">
+    <path d="M84 300 Q80 270 108 282 Q136 300 150 332 L162 352 Q156 360 146 352 Q126 324 100 312 Q86 310 84 300 Z" fill="url(#gBone)" stroke="#a8977c"/>
+    <path d="M276 300 Q280 270 252 282 Q224 300 210 332 L198 352 Q204 360 214 352 Q234 324 260 312 Q274 310 276 300 Z" fill="url(#gBone)" stroke="#a8977c"/>
+    <path d="M146 384 Q180 372 214 384 L210 394 Q180 384 150 394 Z" fill="url(#gBone)" stroke="#a8977c"/>
+   </g>
+   <path d="M252 330 Q250 372 214 380 Q190 386 180 398" stroke="#9a6448" stroke-width="18" fill="none" stroke-linecap="round" opacity=".9"/><path d="M252 330 Q250 372 214 380 Q190 386 180 398" stroke="url(#gCol)" stroke-width="14" fill="none" stroke-linecap="round"/>
+   <!-- bladder -->
+   <g filter="url(#fSh)"><path d="M156 344 Q156 322 180 322 Q204 322 204 344 Q204 366 180 368 Q156 366 156 344 Z" fill="url(#gBlad)" filter="url(#fTex)"/></g>
+   <ellipse cx="172" cy="334" rx="8" ry="4" fill="#fff" opacity=".35"/>
+   <!-- navel + surface cues outside window -->
+   <path d="M70 300 Q60 340 74 404 M290 300 Q300 340 286 404" stroke="#b67b58" fill="none" opacity=".35"/>
+  </symbol>
+ </defs>
+</svg>

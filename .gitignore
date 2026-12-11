@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+figures/_preview.html
+figures/_body4_defs.html

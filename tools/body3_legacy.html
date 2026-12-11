@@ -1,0 +1,139 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <filter id="bl1"><feGaussianBlur stdDeviation=".8"/></filter>
+  <filter id="bl3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="bl6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="orgTex" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" seed="3" result="n"/>
+   <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .35 -.05" result="na"/>
+   <feComposite in="na" in2="SourceAlpha" operator="in" result="nm"/>
+   <feBlend in="SourceGraphic" in2="nm" mode="soft-light" result="t"/>
+   <feGaussianBlur in="t" stdDeviation=".5"/>
+  </filter>
+  <linearGradient id="skinX" x1="0" x2="1"><stop offset="0" stop-color="#c88c69"/><stop offset=".18" stop-color="#e9bf9f"/><stop offset=".5" stop-color="#f3d3ba"/><stop offset=".82" stop-color="#e6b998"/><stop offset="1" stop-color="#bf8260"/></linearGradient>
+  <radialGradient id="headG" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#f4d4bb"/><stop offset=".7" stop-color="#e2ae8c"/><stop offset="1" stop-color="#c58a66"/></radialGradient>
+  <radialGradient id="lungG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f7cfd2"/><stop offset=".7" stop-color="#e7a2a8"/><stop offset="1" stop-color="#cf8088"/></radialGradient>
+  <radialGradient id="heartG" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#e46a5f"/><stop offset=".65" stop-color="#bf3b36"/><stop offset="1" stop-color="#8e2424"/></radialGradient>
+  <radialGradient id="liverG" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#c46a50"/><stop offset=".7" stop-color="#a24a35"/><stop offset="1" stop-color="#7e3324"/></radialGradient>
+  <radialGradient id="stomG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f6c7b6"/><stop offset="1" stop-color="#dc9886"/></radialGradient>
+  <radialGradient id="splG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#b56a8f"/><stop offset="1" stop-color="#7a3a5e"/></radialGradient>
+  <radialGradient id="kidG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#cc7462"/><stop offset="1" stop-color="#94443a"/></radialGradient>
+  <radialGradient id="panG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f6dd9a"/><stop offset="1" stop-color="#d9b25e"/></radialGradient>
+  <radialGradient id="sbG" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#f6c4b8"/><stop offset="1" stop-color="#e09a8c"/></radialGradient>
+  <radialGradient id="bladG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f4c9bd"/><stop offset="1" stop-color="#d48d80"/></radialGradient>
+  <radialGradient id="brainG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f3cdd0"/><stop offset="1" stop-color="#d7a0a6"/></radialGradient>
+  <radialGradient id="gbG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#a6c773"/><stop offset="1" stop-color="#668f3a"/></radialGradient>
+
+  <g id="bodyFull">
+   <!-- ===== SKIN BASE (whole figure) ===== -->
+   <g id="skinShape">
+    <!-- legs -->
+    <path d="M84 372 Q76 460 86 560 Q92 640 96 720 Q98 790 92 850 Q90 868 110 870 L150 870 Q158 862 146 850 Q138 790 142 720 Q150 640 160 560 Q172 470 178 412 Z"/>
+    <path d="M276 372 Q284 460 274 560 Q268 640 264 720 Q262 790 268 850 Q270 868 250 870 L210 870 Q202 862 214 850 Q222 790 218 720 Q210 640 200 560 Q188 470 182 412 Z"/>
+    <!-- arms -->
+    <path d="M70 66 Q38 74 34 120 Q30 200 26 270 Q22 330 18 380 Q14 420 26 436 Q40 446 44 420 Q44 386 50 340 Q58 260 66 170 Z"/>
+    <path d="M290 66 Q322 74 326 120 Q330 200 334 270 Q338 330 342 380 Q346 420 334 436 Q320 446 316 420 Q316 386 310 340 Q302 260 294 170 Z"/>
+    <!-- torso -->
+    <path d="M152 -2 L208 -2 L212 28 Q252 38 292 62 Q310 88 302 130 L292 204 Q280 252 284 292 Q296 334 280 382 Q250 420 182 420 Q110 420 80 382 Q64 334 76 292 Q80 252 68 204 L58 130 Q50 88 68 62 Q108 38 148 28 Z"/>
+   </g>
+   <use href="#skinShape" fill="url(#skinX)" stroke="#a9714f" stroke-width="2.8"/><use href="#skinShape" fill="url(#skinX)"/>
+   <!-- head -->
+   <path d="M160 -34 L200 -34 Q202 -14 210 2 L150 2 Q158 -14 160 -34 Z" fill="url(#skinX)"/>
+   <ellipse cx="180" cy="-80" rx="42" ry="54" fill="url(#headG)"/>
+   <ellipse cx="139" cy="-76" rx="7" ry="13" fill="#dda07f"/><ellipse cx="221" cy="-76" rx="7" ry="13" fill="#dda07f"/>
+
+   <!-- ===== INTERNAL (seen through skin) ===== -->
+   <g opacity=".93">
+    <!-- brain -->
+    <path d="M144 -96 Q146 -130 180 -132 Q214 -130 216 -96 Q214 -76 196 -74 Q180 -70 164 -74 Q146 -78 144 -96 Z" fill="url(#brainG)" filter="url(#orgTex)"/>
+    <g stroke="#c08088" fill="none" stroke-width="1.1" opacity=".8"><path d="M154 -112 Q164 -122 174 -112 Q184 -102 194 -114 Q204 -124 210 -108"/><path d="M152 -94 Q164 -104 176 -96 Q188 -88 200 -98 Q208 -104 212 -92"/><path d="M180 -130 L180 -76"/></g>
+    <!-- arteries and veins -->
+    <g fill="none" stroke-linecap="round" filter="url(#bl1)">
+     <g stroke="#c8362f" stroke-width="2.4" opacity=".8">
+      <path d="M200 100 Q206 80 196 70 L192 -10 Q190 -40 186 -60"/><path d="M196 74 Q240 64 268 84 Q300 110 304 200 Q308 300 316 400"/>
+      <path d="M190 74 Q124 64 94 84 Q60 110 56 200 Q50 300 44 400"/>
+      <path d="M198 186 L194 340 Q190 360 170 380 Q130 420 120 560 Q114 700 118 850 M194 340 Q200 360 196 380 Q236 420 240 560 Q246 700 242 850"/>
+     </g>
+     <g stroke="#3f58a8" stroke-width="2.2" opacity=".6">
+      <path d="M176 100 L172 -10 Q170 -40 174 -60"/><path d="M176 76 Q120 70 90 90 Q62 116 60 200 Q56 300 50 400"/>
+      <path d="M184 76 Q240 70 270 90 Q298 116 300 200 Q304 300 310 400"/>
+      <path d="M180 186 L184 340 Q176 360 160 384 Q124 430 116 560 Q110 700 112 850 M184 340 Q190 360 200 384 Q236 430 244 560 Q250 700 248 850"/>
+     </g>
+    </g>
+    <!-- skeleton (faint) -->
+    <g fill="none" stroke="#fbf6ee" stroke-linecap="round" opacity=".55">
+     <g stroke-width="5">
+      <path d="M174 46 Q130 38 88 54"/><path d="M186 46 Q230 38 272 54"/>
+      <path d="M170 70 Q128 62 104 86"/><path d="M190 70 Q232 62 256 86"/>
+      <path d="M170 88 Q124 80 96 110"/><path d="M190 88 Q236 80 264 110"/>
+      <path d="M170 106 Q120 100 90 136"/><path d="M190 106 Q240 100 270 136"/>
+      <path d="M170 124 Q118 120 86 162"/><path d="M190 124 Q242 120 274 162"/>
+      <path d="M170 142 Q120 142 86 188"/><path d="M190 142 Q240 142 274 188"/>
+      <path d="M170 158 Q124 166 94 208"/><path d="M190 158 Q236 166 266 206"/>
+     </g>
+     <path d="M174 60 L174 170 M186 60 L186 170" stroke-width="5"/>
+     <path d="M84 300 Q84 272 112 286 Q140 306 156 350 M276 300 Q276 272 248 286 Q220 306 204 350 M156 376 Q180 368 204 376" stroke-width="8"/>
+     <path d="M132 400 Q126 560 128 700 Q130 790 126 840 M228 400 Q234 560 232 700 Q230 790 234 840" stroke-width="9"/>
+     <path d="M48 120 Q40 200 36 280 M312 120 Q320 200 324 280 M36 290 Q30 350 26 420 M324 290 Q330 350 334 420" stroke-width="6"/>
+    </g>
+    <!-- trachea + oesophagus -->
+    <rect x="173" y="-6" width="14" height="88" rx="6" fill="#efd5ce" opacity=".9"/>
+    <g stroke="#d4aea5" stroke-width="1.4"><path d="M174 4 H186 M174 14 H186 M174 24 H186 M174 34 H186 M174 44 H186 M174 54 H186 M174 64 H186"/></g>
+    <!-- lungs -->
+    <path d="M168 72 Q126 64 102 98 Q84 136 86 192 Q114 186 140 188 Q164 190 172 182 Q160 150 168 118 Q172 94 168 72 Z" fill="url(#lungG)" filter="url(#orgTex)"/>
+    <path d="M192 72 Q234 64 258 98 Q276 136 274 192 Q246 186 222 192 Q238 172 230 150 Q214 136 198 128 Q190 100 192 72 Z" fill="url(#lungG)" filter="url(#orgTex)"/>
+    <g stroke="#c98088" fill="none" stroke-width="1.2" opacity=".7"><path d="M96 134 Q128 128 164 116"/><path d="M92 162 Q124 152 150 174"/><path d="M262 122 Q236 132 212 142"/></g>
+    <!-- heart + great vessels -->
+    <path d="M198 122 Q194 92 206 82 Q222 72 236 86 Q240 96 232 104" stroke="#d24c45" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M186 124 Q184 98 186 80" stroke="#5b6fb8" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M180 132 Q172 114 190 108 Q208 102 224 114 Q246 128 242 156 Q236 182 208 192 Q186 196 176 180 Q166 160 180 132 Z" fill="url(#heartG)" filter="url(#orgTex)"/>
+    <path d="M192 114 Q214 142 206 190" stroke="#f2d08e" stroke-width="3" fill="none" opacity=".8"/>
+    <ellipse cx="202" cy="128" rx="14" ry="7" fill="#fff" opacity=".18"/>
+    <!-- diaphragm (subtle) -->
+    <path d="M84 200 Q126 172 180 190 Q234 172 276 200" stroke="#c97064" stroke-width="3" fill="none" opacity=".5"/>
+    <!-- kidneys (behind) -->
+    <path d="M104 238 Q94 258 106 280 Q122 292 128 274 Q120 258 128 242 Q120 228 104 238 Z" fill="url(#kidG)" opacity=".75"/>
+    <path d="M256 232 Q266 252 252 274 Q236 284 232 268 Q240 252 232 238 Q240 224 256 232 Z" fill="url(#kidG)" opacity=".75"/>
+    <!-- pancreas -->
+    <path d="M150 242 Q190 232 236 236 Q244 242 236 248 Q196 250 160 254 Q146 252 150 242 Z" fill="url(#panG)" filter="url(#orgTex)"/>
+    <!-- liver -->
+    <path d="M78 206 Q120 188 186 196 Q224 200 226 214 Q190 222 160 238 Q126 262 98 258 Q74 242 78 206 Z" fill="url(#liverG)" filter="url(#orgTex)"/>
+    <path d="M176 198 Q168 220 156 238" stroke="#7a2d1f" stroke-width="1.2" fill="none" opacity=".6"/>
+    <path d="M98 212 Q132 202 172 206" stroke="#fff" stroke-width="5" fill="none" opacity=".15" stroke-linecap="round" filter="url(#bl1)"/>
+    <path d="M128 248 Q122 236 134 232 Q146 232 142 246 Q138 256 128 248 Z" fill="url(#gbG)"/>
+    <!-- stomach -->
+    <path d="M206 204 Q240 194 258 214 Q266 240 244 256 Q222 264 204 248 Q216 234 204 222 Z" fill="url(#stomG)" filter="url(#orgTex)"/>
+    <path d="M214 216 Q236 214 248 232 M212 232 Q230 230 240 246" stroke="#c9806f" fill="none" opacity=".6"/>
+    <!-- spleen -->
+    <path d="M260 198 Q284 206 282 234 Q272 250 258 240 Q264 222 254 208 Z" fill="url(#splG)" filter="url(#orgTex)"/>
+    <!-- large intestine -->
+    <path d="M114 334 L114 266 Q116 252 132 254 L232 254 Q250 254 250 268 L250 330 Q248 368 214 376 Q194 380 186 392" stroke="#d4a38a" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M114 334 L114 266 Q116 252 132 254 L232 254 Q250 254 250 268 L250 330 Q248 368 214 376 Q194 380 186 392" stroke="#e9bea6" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 3"/>
+    <!-- small intestine -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M138 272 Q160 262 182 274 Q204 286 226 274 Q240 270 236 290 Q228 304 206 298 Q184 292 166 302 Q142 314 132 300 Q126 286 146 288 Q166 290 182 304 Q198 318 220 314 Q236 310 234 326 Q226 338 204 332 Q182 326 164 334 Q146 340 138 326" stroke="#d98d7e" stroke-width="15"/>
+     <path d="M138 272 Q160 262 182 274 Q204 286 226 274 Q240 270 236 290 Q228 304 206 298 Q184 292 166 302 Q142 314 132 300 Q126 286 146 288 Q166 290 182 304 Q198 318 220 314 Q236 310 234 326 Q226 338 204 332 Q182 326 164 334 Q146 340 138 326" stroke="url(#sbG)" stroke-width="11"/>
+     <path d="M138 270 Q160 260 182 272 Q204 284 226 272 M146 286 Q166 288 182 302" stroke="#fde3da" stroke-width="2.5" opacity=".7"/>
+    </g>
+    <!-- bladder -->
+    <path d="M158 346 Q158 324 180 324 Q202 324 202 346 Q202 366 180 368 Q158 366 158 346 Z" fill="url(#bladG)" filter="url(#orgTex)"/>
+    <!-- leg muscles hint -->
+    <g fill="none" stroke="#c97f68" opacity=".35" stroke-width="1.5"><path d="M100 450 Q110 560 112 640 M160 450 Q150 560 140 640 M260 450 Q250 560 248 640 M200 450 Q210 560 220 640"/></g>
+   </g>
+
+   <!-- ===== SKIN OVERLAY (sheen so organs sit beneath skin) ===== -->
+   <use href="#skinShape" fill="#f4d3bb" opacity=".22"/>
+   <path d="M160 -34 L200 -34 Q202 -14 210 2 L150 2 Q158 -14 160 -34 Z" fill="#f4d3bb" opacity=".22"/><path d="M164 -30 Q170 -10 156 4 M196 -30 Q190 -10 204 4" stroke="#c48b69" fill="none" opacity=".5"/>
+   <ellipse cx="180" cy="-80" rx="42" ry="54" fill="#f4d3bb" opacity=".2"/>
+   <!-- outline and surface anatomy -->
+      <ellipse cx="180" cy="-80" rx="42" ry="54" fill="none" stroke="#a9714f" stroke-width="1.3"/>
+   <path d="M142 -110 Q150 -140 180 -142 Q212 -140 218 -110 Q206 -128 180 -128 Q156 -128 142 -110 Z" fill="#5a3b2a"/>
+   <path d="M166 -82 Q171 -85 176 -82 M184 -82 Q189 -85 194 -82" stroke="#5a3a2a" stroke-width="2" fill="none"/>
+   <path d="M180 -76 Q177 -64 183 -62" stroke="#b67b58" fill="none" stroke-width="1.3"/>
+   <path d="M170 -50 Q180 -46 190 -50" stroke="#a5584a" stroke-width="2" fill="none"/>
+   <ellipse cx="180" cy="300" rx="3" ry="4" fill="#b67b58" opacity=".6"/>
+   <path d="M110 64 Q140 80 168 70 M250 64 Q220 80 192 70" stroke="#c48b69" fill="none" opacity=".5"/>
+   <path d="M98 370 Q140 400 180 404 Q220 400 262 370" stroke="#c48b69" fill="none" opacity=".4"/>
+  </g>
+ </defs>
+</svg>
