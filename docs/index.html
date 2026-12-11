@@ -472,54 +472,63 @@ dfn{font-style:normal;font-weight:600;color:var(--ink);background:linear-gradien
  </figure>
  <p>Bleeding removes fluid, so less blood returns to the heart. With less filling, each beat ejects less (stroke volume falls; the Frank–Starling mechanism). If nothing else changed, cardiac output and blood pressure would fall immediately. The body changes the other terms to compensate.</p>
 
-<figure class="fig"><svg viewBox="0 0 700 360" width="100%" role="img" aria-label="Illustrated circulation as a control loop: heart pump, arteries with pressure sensor, arterioles as valves, veins as reservoir, brainstem as controller, bleeding as a leak" class="circ">
- <defs>
-  <linearGradient id="gArt" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e0475a"/><stop offset="1" stop-color="#a3122a"/></linearGradient>
-  <linearGradient id="gVein" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5a6fbf"/><stop offset="1" stop-color="#2f3f86"/></linearGradient>
-  <radialGradient id="gBrain" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ffd6dc"/><stop offset="1" stop-color="#e69aa6"/></radialGradient>
-  <marker id="ta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0d5c63"/></marker>
- </defs>
- <!-- controller -->
- <path d="M300 40 Q300 12 340 12 Q360 0 380 12 Q420 12 418 40 Q430 62 404 72 Q380 84 350 78 Q316 80 306 64 Q290 56 300 40 Z" fill="url(#gBrain)" stroke="#b5677a"/>
- <path d="M322 32 Q340 24 352 36 M362 26 Q378 22 392 36 M330 54 Q350 46 372 56" stroke="#b5677a" fill="none"/>
- <text x="430" y="30" class="h">Brainstem: the controller</text>
- <!-- arteries (top pipe) -->
- <path d="M200 170 L560 170" stroke="#c22a3d" stroke-width="22" stroke-linecap="round"/><path d="M200 164 L560 164" stroke="#ef6b7a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
- <!-- veins (bottom pipe) -->
- <path d="M560 270 L200 270" stroke="#3a4c9c" stroke-width="30" stroke-linecap="round"/><path d="M560 261 L200 261" stroke="#7083d0" stroke-width="5" stroke-linecap="round" opacity=".7"/><path d="M200 270 Q150 270 160 250" stroke="#3a4c9c" stroke-width="22" fill="none"/>
- <ellipse cx="380" cy="270" rx="60" ry="26" fill="url(#gVein)"/>
- <text x="430" y="320" text-anchor="middle">Veins: the reservoir</text>
- <!-- organs -->
- <rect x="556" y="140" width="138" height="160" rx="16" fill="#fbe7dc" stroke="#c98d6c"/>
- <text x="620" y="162" text-anchor="middle" class="h">Organs</text>
- <circle cx="595" cy="190" r="13" fill="url(#gBrain)"/><text x="615" y="194">Brain</text>
- <path d="M584 214 Q580 206 590 204 Q598 202 604 210 Q612 218 600 228 Q590 230 584 214 Z" fill="#c22a3d"/><text x="615" y="220">Heart</text>
- <rect x="583" y="238" width="24" height="12" rx="6" fill="#d39a7a"/><text x="615" y="248">Gut</text>
- <path d="M585 262 Q580 270 588 280 Q598 284 598 272 Q596 264 585 262 Z" fill="#9c4436"/><text x="615" y="278">Kidney, skin</text>
- <!-- arteriole valves -->
- <g transform="translate(500 170)"><rect x="-14" y="-24" width="28" height="48" rx="5" fill="#f0c44c" stroke="#9a5b00"/><path d="M-10 -8 L10 -8 M-10 8 L10 8" stroke="#9a5b00" stroke-width="3"/></g>
- <text x="500" y="214" text-anchor="middle">Arterioles: valves (SVR)</text>
- <!-- pressure gauge + baroreceptor -->
- <line x1="300" y1="160" x2="300" y2="134" stroke="#56606a" stroke-width="4"/>
- <circle cx="300" cy="120" r="20" fill="#fff" stroke="#56606a" stroke-width="3"/><path d="M300 120 L312 108" stroke="#a3122a" stroke-width="3"/><circle cx="300" cy="120" r="3" fill="#151a1e"/>
- <text x="300" y="204" text-anchor="middle">BP sensor (baroreceptors)</text>
- <path d="M310 102 Q320 88 334 80" stroke="#0d5c63" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ta)"/>
- <!-- heart pump -->
- <path d="M150 180 Q130 150 158 142 Q180 136 194 154 Q222 170 214 206 Q204 240 168 250 Q140 252 132 226 Q122 200 150 180 Z" fill="url(#gHeart)" stroke="#7a0f1f" stroke-width="2"/>
- <text x="66" y="200" text-anchor="middle" class="h">Heart:</text><text x="66" y="216" text-anchor="middle" class="h">the pump</text><text x="66" y="234" text-anchor="middle">CO = HR × SV</text>
- <!-- control outputs -->
- <path d="M308 66 Q220 70 186 140" stroke="#0d5c63" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ta)"/>
- <text x="196" y="74">↑ rate, ↑ force</text>
- <path d="M412 66 Q480 80 496 140" stroke="#0d5c63" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ta)"/>
- <text x="520" y="112">squeeze valves</text>
- <path d="M394 80 Q420 180 400 240" stroke="#0d5c63" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ta)"/>
- <text x="428" y="236">squeeze veins</text>
- <!-- leak -->
- <path d="M300 286 Q296 300 300 306 Q304 300 300 286 Z M290 314 Q287 324 290 328 Q293 324 290 314 Z M310 320 Q307 330 310 334 Q313 330 310 320 Z" fill="#a3122a"/>
- <text x="300" y="352" text-anchor="middle" class="h" style="fill:#a3122a">Bleeding: the leak</text>
- <!-- flow arrows -->
- <path d="M250 170 L270 170 M430 170 L450 170" stroke="#fff" stroke-width="3" marker-end="url(#ta)"/>
-</svg><figcaption>For engineers, the circulation is a closed-loop control system. <b>Plant:</b> heart, vessels and blood. <b>Sensor:</b> baroreceptors. <b>Controller:</b> brainstem cardiovascular centres. <b>Actuators:</b> heart rate and force, arteriolar and venous tone. <b>Set point:</b> arterial pressure. <b>Disturbance:</b> the leak. The controller holds pressure near the set point by spending reserve, which is why pressure is a poor measure of how much reserve is left. Illustration, not to scale.</figcaption></figure>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 700" width="100%" role="img" aria-label="Animated isometric illustration of the circulation as a control loop during hemorrhage"><title>The circulation as a control loop during hemorrhage</title><style>
+.cl-t{font:700 15px Helvetica,Arial,sans-serif;fill:#151a1e}
+.cl-s{font:12.5px Helvetica,Arial,sans-serif;fill:#56606a}
+.cl-flowA{stroke-dasharray:3 13;animation:cl-flow 1s linear infinite}
+.cl-flowV{stroke-dasharray:3 13;animation:cl-flow 1.6s linear infinite}
+.cl-sig{animation:cl-flow 1.2s linear infinite}
+@keyframes cl-flow{to{stroke-dashoffset:-32}}
+.cl-heart{animation:cl-beat .9s ease-in-out infinite}
+@keyframes cl-beat{0%,100%{transform:scale(1)}12%{transform:scale(1.07)}24%{transform:scale(.97)}36%{transform:scale(1.03)}}
+.cl-needle{animation:cl-needle 2.4s ease-in-out infinite}
+@keyframes cl-needle{0%,100%{transform:rotate(0)}50%{transform:rotate(-38deg)}}
+.cl-valve{animation:cl-valve 2.4s ease-in-out infinite}
+@keyframes cl-valve{0%,100%{transform:scale(1)}50%{transform:scale(1.12,.86)}}
+.cl-drop{animation:cl-drop 1.65s ease-in infinite}
+@keyframes cl-drop{0%{transform:translateY(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateY(52px);opacity:0}}
+.cl-pool{animation:cl-pool 3.3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes cl-pool{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.cl-glow{animation:cl-glow 1.8s ease-in-out infinite}
+@keyframes cl-glow{0%,100%{opacity:.4}50%{opacity:1}}
+.cl-ecg{stroke-dasharray:180;animation:cl-ecg 1.8s linear infinite}
+@keyframes cl-ecg{from{stroke-dashoffset:180}to{stroke-dashoffset:0}}
+.cl-wave{animation:cl-wave 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes cl-wave{0%,100%{transform:translateY(0)}50%{transform:translateY(2px)}}
+@media (prefers-reduced-motion:reduce){.cl-flowA,.cl-flowV,.cl-sig,.cl-heart,.cl-needle,.cl-valve,.cl-drop,.cl-pool,.cl-glow,.cl-ecg,.cl-wave{animation:none}}
+</style><defs>
+<radialGradient id="cl-brain" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ffdbe1"/><stop offset="1" stop-color="#e69aa6"/></radialGradient>
+<radialGradient id="cl-heartG" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#f06a5e"/><stop offset=".6" stop-color="#c23432"/><stop offset="1" stop-color="#7a1616"/></radialGradient>
+<linearGradient id="cl-glass" x1="0" x2="1"><stop offset="0" stop-color="#c9d6f2" stop-opacity=".55"/><stop offset=".35" stop-color="#ffffff" stop-opacity=".75"/><stop offset="1" stop-color="#aebee6" stop-opacity=".55"/></linearGradient>
+</defs><rect width="1040" height="700" fill="#ffffff"/><g ><polygon points="930.6,379.8 557.2,595.4 557.2,580.0 930.6,364.4" fill="#cfd7dc"/><polygon points="46.6,300.6 557.2,595.4 557.2,580.0 46.6,285.2" fill="#dfe5e9"/><polygon points="420.0,69.6 930.6,364.4 557.2,580.0 46.6,285.2" fill="#f1f4f6"/></g>
+<g stroke="#e2e8ec" stroke-width="1"><path d="M442.9 82.8 L69.4 298.4"/><path d="M481.0 104.8 L107.5 320.4"/><path d="M519.1 126.8 L145.6 342.4"/><path d="M557.2 148.8 L183.7 364.4"/><path d="M595.3 170.8 L221.9 386.4"/><path d="M633.4 192.8 L260.0 408.4"/><path d="M671.5 214.8 L298.1 430.4"/><path d="M709.6 236.8 L336.2 452.4"/><path d="M747.7 258.8 L374.3 474.4"/><path d="M785.8 280.8 L412.4 496.4"/><path d="M823.9 302.8 L450.5 518.4"/><path d="M862.0 324.8 L488.6 540.4"/><path d="M900.1 346.8 L526.7 562.4"/><path d="M397.1 82.8 L907.7 377.6"/><path d="M359.0 104.8 L869.6 399.6"/><path d="M320.9 126.8 L831.5 421.6"/><path d="M282.8 148.8 L793.4 443.6"/><path d="M244.7 170.8 L755.3 465.6"/><path d="M206.6 192.8 L717.2 487.6"/><path d="M168.5 214.8 L679.1 509.6"/><path d="M130.4 236.8 L641.0 531.6"/><path d="M92.3 258.8 L602.9 553.6"/><path d="M54.2 280.8 L564.8 575.6"/></g>
+<g ><polygon points="686.7,241.2 629.6,274.2 629.6,208.2 686.7,175.2" fill="#2c363e"/><polygon points="530.5,217.0 629.6,274.2 629.6,208.2 530.5,151.0" fill="#3a4650"/><polygon points="587.7,118.0 686.7,175.2 629.6,208.2 530.5,151.0" fill="#4b5964"/></g>
+<polygon points="679.1,232.4 637.2,256.6 637.2,214.8 679.1,190.6" fill="#0b141a"/>
+<path d="M676.1 215.7 L674.4 216.6 L672.8 217.6 L671.1 218.5 L669.5 205.4 L667.8 233.6 L666.2 216.1 L664.5 222.3 L662.9 223.3 L661.3 224.2 L659.6 225.2 L658.0 226.1 L656.3 227.1 L654.7 228.0 L653.0 229.0 L651.4 215.9 L649.7 244.1 L648.1 226.5 L646.4 232.8 L644.8 233.7 L643.2 234.7 L641.5 235.6 L639.9 236.6" stroke="#5cf0a0" stroke-width="2" fill="none" stroke-linejoin="round" class="cl-ecg"/>
+<g class="cl-glow"><ellipse cx="608.6" cy="146.9" rx="46" ry="12" fill="#5cc6cf" opacity=".25"/></g><g transform="translate(570.6 90.9)"><path d="M10 34 Q8 6 38 4 Q70 6 68 32 Q74 50 56 54 Q40 60 22 54 Q4 50 10 34 Z" fill="url(#cl-brain)" stroke="#b5677a"/><path d="M22 22 Q32 14 40 24 Q48 34 58 22 M18 40 Q30 32 40 40 Q50 48 62 38 M38 6 L38 54" stroke="#b5677a" stroke-width="1.4" fill="none"/><path d="M34 54 Q36 66 42 74" stroke="#d99aa6" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+<path d="M343.8 195.0 L641.0 366.6" stroke="#7d1620" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M343.8 195.0 L641.0 366.6" stroke="#c42e3a" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M343.8 195.0 L641.0 366.6" stroke="#e9606b" stroke-width="7" fill="none" stroke-linecap="round" class="cl-flowA"/><path d="M343.8 195.0 L641.0 366.6" stroke="#ff8a92" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7" transform="translate(0 -5)"/>
+<path d="M400.9 228.0 L400.9 186.8" stroke="#56606a" stroke-width="5"/><circle cx="400.9" cy="170.8" r="20" fill="#ffffff" stroke="#56606a" stroke-width="4"/><path d="M387.9 176.8 A14 14 0 0 1 413.9 176.8" stroke="#e3e8eb" stroke-width="4" fill="none"/><g class="cl-needle" style="transform-origin:400.9px 170.8px"><path d="M400.9 170.8 L411.9 160.8" stroke="#a3122a" stroke-width="3" stroke-linecap="round"/></g><circle cx="400.9" cy="170.8" r="3" fill="#151a1e"/>
+<g class="cl-valve" style="transform-origin:568.6px 324.8px"><g ><polygon points="589.6,336.9 566.7,350.1 566.7,323.7 589.6,310.5" fill="#c99a2e"/><polygon points="547.7,339.1 566.7,350.1 566.7,323.7 547.7,312.7" fill="#e2b74a"/><polygon points="570.5,299.5 589.6,310.5 566.7,323.7 547.7,312.7" fill="#f6d36b"/></g></g><g transform="translate(568.6 312.8)"><path d="M0 0 L0 -10" stroke="#9a5b00" stroke-width="3"/><ellipse cx="0" cy="-12" rx="13" ry="7" fill="none" stroke="#9a5b00" stroke-width="3"/></g>
+<g ><polygon points="759.1,441.4 568.6,551.4 568.6,476.6 759.1,366.6" fill="#e1bca9"/><polygon points="492.4,507.4 568.6,551.4 568.6,476.6 492.4,432.6" fill="#efd2c3"/><polygon points="682.9,322.6 759.1,366.6 568.6,476.6 492.4,432.6" fill="#fbe9df"/></g>
+<ellipse cx="694.4" cy="360.0" rx="15" ry="10" fill="url(#cl-brain)" stroke="#b5677a"/>
+<path d="M652.4 393.2 l-12 -10 q-6 -10 4 -12 q6 0 8 6 q2 -6 8 -6 q10 2 4 12 z" fill="#c22a3d"/>
+<rect x="596.5" y="402.4" width="28" height="12" rx="6" fill="#e3a688"/>
+<path d="M562.6 422.6 q-12 8 -2 18 q10 6 12 -4 q-6 -2 0 -8 q-2 -8 -10 -6 z" fill="#9c4436"/>
+<path d="M538.1 450.2 L221.9 267.6" stroke="#1f2d66" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M538.1 450.2 L221.9 267.6" stroke="#3a4c9c" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M538.1 450.2 L221.9 267.6" stroke="#6f83d0" stroke-width="7" fill="none" stroke-linecap="round" class="cl-flowV"/><path d="M538.1 450.2 L221.9 267.6" stroke="#8b9ce0" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7" transform="translate(0 -5)"/>
+<path d="M359.0 393.0 L359.0 322.6 A45.8 26.4 0 0 1 450.6 322.6 L450.6 393.0 A45.8 26.4 0 0 1 359.0 393.0 Z" fill="url(#cl-glass)"/><path d="M362.0 391.0 L362.0 354.3 A42.8 24.4 0 0 0 447.6 354.3 L447.6 391.0 A42.8 24.4 0 0 1 362.0 391.0 Z" fill="#3a4c9c" opacity=".9"/><ellipse cx="404.8" cy="354.3" rx="42.8" ry="24.4" fill="#7d93dd" opacity=".95" class="cl-wave"/><ellipse cx="404.8" cy="322.6" rx="45.8" ry="26.4" fill="#e8f0ff" opacity=".55" stroke="#ffffff" stroke-opacity=".7"/>
+<ellipse cx="324.9" cy="389.4" rx="34" ry="9" fill="#a3122a" opacity=".55" class="cl-pool"/><path d="M320.9 331.4 q-4 8 0 12 q4 -4 0 -12 z" fill="#a3122a" class="cl-drop" style="animation-delay:0s"/><path d="M320.9 331.4 q-4 8 0 12 q4 -4 0 -12 z" fill="#a3122a" class="cl-drop" style="animation-delay:0.55s"/><path d="M320.9 331.4 q-4 8 0 12 q4 -4 0 -12 z" fill="#a3122a" class="cl-drop" style="animation-delay:1.1s"/>
+<g ><polygon points="340.0,269.8 267.6,311.6 267.6,291.8 340.0,250.0" fill="#c2cbd1"/><polygon points="195.2,269.8 267.6,311.6 267.6,291.8 195.2,250.0" fill="#d5dce1"/><polygon points="267.6,208.2 340.0,250.0 267.6,291.8 195.2,250.0" fill="#e9edf0"/></g>
+<g class="cl-heart" style="transform-origin:271.4px 201.6px"><ellipse cx="275.4" cy="257.6" rx="48" ry="12" fill="#000" opacity=".12"/><g transform="translate(219.4 139.6)"><path d="M44 26 Q42 4 60 2 Q78 2 80 20" stroke="#c42e3a" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M30 30 Q28 12 34 4" stroke="#4d62ad" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M30 30 Q20 22 30 18 Q46 10 70 22 Q100 36 98 70 Q94 102 62 116 Q40 122 26 104 Q6 80 14 52 Q18 38 30 30 Z" fill="url(#cl-heartG)" stroke="#6e1414" stroke-width="1.5"/><path d="M44 30 Q66 62 58 114" stroke="#f3d394" stroke-width="4" fill="none" opacity=".85"/><path d="M44 30 Q66 62 58 114" stroke="#9c1f1f" stroke-width="1.2" fill="none"/><ellipse cx="46" cy="44" rx="14" ry="8" fill="#fff" opacity=".22"/></g></g>
+<path id="cl-s-in" d="M406.9 148.8 Q490.8 72.9 574.6 112.9" stroke="#0d5c63" stroke-width="2.2" fill="none" stroke-dasharray="6 6" class="cl-sig"/>
+<circle r="5" fill="#2bd1dc" stroke="#fff" stroke-width="1.5"><animateMotion dur="1.8s" repeatCount="indefinite" begin="0s"><mpath href="#cl-s-in" xlink:href="#cl-s-in"/></animateMotion></circle>
+<path id="cl-s-heart" d="M578.6 92.9 Q436.0 -32.1 293.4 127.6" stroke="#0d5c63" stroke-width="2.2" fill="none" stroke-dasharray="6 6" class="cl-sig"/>
+<circle r="5" fill="#2bd1dc" stroke="#fff" stroke-width="1.5"><animateMotion dur="1.8s" repeatCount="indefinite" begin="-0.9s"><mpath href="#cl-s-heart" xlink:href="#cl-s-heart"/></animateMotion></circle>
+<path id="cl-s-valve" d="M638.6 122.9 Q605.6 92.9 572.6 274.8" stroke="#0d5c63" stroke-width="2.2" fill="none" stroke-dasharray="6 6" class="cl-sig"/>
+<circle r="5" fill="#2bd1dc" stroke="#fff" stroke-width="1.5"><animateMotion dur="1.8s" repeatCount="indefinite" begin="-0.9s"><mpath href="#cl-s-valve" xlink:href="#cl-s-valve"/></animateMotion></circle>
+<path id="cl-s-vein" d="M618.6 142.9 Q511.7 172.9 404.8 318.2" stroke="#0d5c63" stroke-width="2.2" fill="none" stroke-dasharray="6 6" class="cl-sig"/>
+<circle r="5" fill="#2bd1dc" stroke="#fff" stroke-width="1.5"><animateMotion dur="1.8s" repeatCount="indefinite" begin="-0.9s"><mpath href="#cl-s-vein" xlink:href="#cl-s-vein"/></animateMotion></circle>
+<g><path d="M223.4 197.6 L186.0 197.6" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="223.4" cy="197.6" r="3" fill="#56606a"/><text x="180.0" y="195.6" text-anchor="end" class="cl-t">Heart: the pump</text><text x="180.0" y="212.6" text-anchor="end" class="cl-s">CO = HR × SV</text><path d="M386.9 156.8 L346.9 100.8" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="386.9" cy="156.8" r="3" fill="#56606a"/><text x="340.9" y="98.8" text-anchor="end" class="cl-t">Pressure sensor</text><text x="340.9" y="115.8" text-anchor="end" class="cl-s">baroreceptors</text><path d="M644.6 106.9 L694.6 76.9" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="644.6" cy="106.9" r="3" fill="#56606a"/><text x="700.6" y="74.9" text-anchor="start" class="cl-t">Brainstem: the controller</text><text x="700.6" y="91.9" text-anchor="start" class="cl-s">raises HR; squeezes arterioles and veins</text><path d="M586.6 318.8 L664.6 298.8" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="586.6" cy="318.8" r="3" fill="#56606a"/><text x="670.6" y="296.8" text-anchor="start" class="cl-t">Arterioles: valves</text><text x="670.6" y="313.8" text-anchor="start" class="cl-s">systemic vascular resistance (SVR)</text><path d="M660.1 454.6 L696.1 454.6" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="660.1" cy="454.6" r="3" fill="#56606a"/><text x="702.1" y="452.6" text-anchor="start" class="cl-t">Organs</text><text x="702.1" y="469.6" text-anchor="start" class="cl-s">brain and heart protected;</text><text x="702.1" y="484.6" class="cl-s">gut, kidney and skin starved</text><path d="M376.2 402.9 L336.2 472.9" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="376.2" cy="402.9" r="3" fill="#56606a"/><text x="342.2" y="470.9" text-anchor="start" class="cl-t">Veins: the reservoir</text><text x="342.2" y="487.9" text-anchor="start" class="cl-s">most of the blood volume</text><path d="M294.9 391.4 L250.9 431.4" stroke="#56606a" stroke-width="1" fill="none"/><circle cx="294.9" cy="391.4" r="3" fill="#56606a"/><text x="244.9" y="429.4" text-anchor="end" class="cl-t">Bleeding: the leak</text><text x="244.9" y="446.4" text-anchor="end" class="cl-s">the disturbance the loop must absorb</text></g>
+<g transform="translate(36 610)" class="cl-s"><rect x="0" y="-4" width="26" height="8" rx="4" fill="#c42e3a"/><text x="34" y="4">arterial flow</text><rect x="0" y="16" width="26" height="8" rx="4" fill="#3a4c9c"/><text x="34" y="24">venous return</text><path d="M0 40 H26" stroke="#0d5c63" stroke-width="2.2" stroke-dasharray="6 6"/><circle cx="13" cy="40" r="4" fill="#2bd1dc"/><text x="34" y="44">nerve signals</text></g><text x="1024" y="688" text-anchor="end" class="cl-s" style="font-size:10.5px">Original illustration, trauma_101 project. Schematic.</text></svg><figcaption>For engineers, the circulation is a closed-loop control system. <b>Plant:</b> heart, vessels and blood. <b>Sensor:</b> baroreceptors. <b>Controller:</b> brainstem cardiovascular centres. <b>Actuators:</b> heart rate and force, arteriolar and venous tone. <b>Set point:</b> arterial pressure. <b>Disturbance:</b> the leak. The controller holds pressure near the set point by spending reserve, which is why pressure is a poor measure of how much reserve is left. Animated: the heart beats, blood flows (red arterial, blue venous), nerve signals travel from the sensor to the brainstem and out to the heart, arterioles and veins, and blood leaks from the circuit. Schematic, not to scale.</figcaption></figure>
  <h3>The compensation chain</h3>
  <figure class="fig">
   <div class="chain">

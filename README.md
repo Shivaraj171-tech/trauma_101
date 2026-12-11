@@ -33,7 +33,8 @@ In the Indian study, recurring causes of preventable death included missing or p
 
 ## 2. Why bleeding is recognised late
 
-<p align="center"><img src="figures/fig3_circulation_control_loop.png" alt="The circulation as a control loop during hemorrhage" width="720"></p>
+<p align="center"><img src="figures/fig3_circulation_control_loop.svg" alt="Animated isometric illustration: the circulation as a control loop during hemorrhage" width="820"></p>
+<p align="center"><sub>Animated: the heart beats, arterial (red) and venous (blue) blood flows, nerve signals (teal) travel from the pressure sensor to the brainstem and back out to the heart, arterioles and veins, while blood leaks from the circuit. A static PNG is provided for print.</sub></p>
 
 The circulation behaves like a closed-loop controller. Pressure sensors (**baroreceptors**) detect falling pressure; the **brainstem** raises heart rate and squeezes arterioles and veins to hold blood pressure at its set point. This compensation is lifesaving, but it hides blood loss:
 
@@ -111,14 +112,14 @@ trauma_101/
 |---|---|---|
 | <img src="figures/fig1_efast_windows_labelled.png" width="200"> | **Fig. 1** Thoraco-abdominal anatomy with labelled organs and the six eFAST windows · [SVG](figures/fig1_efast_windows_labelled.svg) · [PNG](figures/fig1_efast_windows_labelled.png) | Methods / background figure |
 | <img src="figures/fig2_body_anterior.png" width="90"> | **Fig. 2** Full-body anterior view, organs in situ, unlabelled · [SVG](figures/fig2_body_anterior.svg) · [PNG](figures/fig2_body_anterior.png) | Base for custom annotation (injury sites, scan plans) |
-| <img src="figures/fig3_circulation_control_loop.png" width="200"> | **Fig. 3** The circulation as a control loop during hemorrhage · [SVG](figures/fig3_circulation_control_loop.svg) · [PNG](figures/fig3_circulation_control_loop.png) | Rationale for reserve monitoring |
+| <img src="figures/fig3_circulation_control_loop.png" width="200"> | **Fig. 3** The circulation as a control loop during hemorrhage (isometric; animated SVG, static PNG) · [SVG](figures/fig3_circulation_control_loop.svg) · [PNG](figures/fig3_circulation_control_loop.png) | Rationale for reserve monitoring |
 | <img src="figures/fig4_probe_cross_section.png" width="200"> | **Fig. 4** Probe and beam through liver to blood in Morison's pouch · [SVG](figures/fig4_probe_cross_section.svg) · [PNG](figures/fig4_probe_cross_section.png) | Ultrasound principle |
 
 All figures are original illustrations made for this project, schematic and not to scale. Suggested legend credit: *"Original illustration, trauma_101 project."* To regenerate:
 
 ```bash
 pip install playwright && python3 -m playwright install chromium   # PNG export only
-python3 tools/gen_body5.py && python3 tools/make_figures.py
+python3 tools/gen_body5.py && python3 tools/make_figures.py && python3 tools/gen_circulation.py
 ```
 
 ---

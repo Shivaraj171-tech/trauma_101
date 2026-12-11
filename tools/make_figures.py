@@ -101,7 +101,7 @@ fig3 = svg2(700, 380, circ.replace('<svg ', '<svg x="0" y="10" width="700" heigh
 fig4 = svg2(780, 320, probe.replace('<svg ', '<svg x="0" y="10" width="770" height="300" ', 1), 'Ultrasound probe and beam, cross-section through Morison\'s pouch')
 
 out = {'fig1_efast_windows_labelled': fig1, 'fig2_body_anterior': fig2,
-       'fig3_circulation_control_loop': fig3, 'fig4_probe_cross_section': fig4}
+       'fig4_probe_cross_section': fig4}
 for k, v in out.items():
     open(os.path.join(FIG, k + '.svg'), 'w').write(v)
 print('SVGs written:', ', '.join(out))
