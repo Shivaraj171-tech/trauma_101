@@ -16,7 +16,7 @@ An ICMR-funded research project · teaching material, figures and research notes
 6. [Repository contents](#6-repository-contents)
 7. [Figures](#7-figures)
 
-**Start here:** [Knowledge base](knowledge/README.md) (10 chapters, read on GitHub) · [Project documents](project/README.md) (architecture, data, regulatory, validation) · [Data tables](data/README.md) (CSV/JSON/BibTeX) · [Interactive course](docs/index.html)
+**Start here:** [Knowledge base](knowledge/README.md) (10-chapter course) · [Handbook](handbook/README.md) (14-chapter deep reference) · [Project documents](project/README.md) (architecture, data, regulatory, validation) · [Data tables](data/README.md) (CSV/JSON/BibTeX) · [Interactive course](docs/index.html)
 
 ---
 
@@ -103,6 +103,9 @@ Full staged plan: [project/05-validation-plan.md](project/05-validation-plan.md)
 ```
 trauma_101/
 ├── knowledge/   The course as 10 Markdown chapters + glossary, readable on GitHub
+├── handbook/    14-chapter reference: anatomy, physiology, US physics, eFAST technique,
+│                chest/heart, resuscitation, grading, special populations, scores,
+│                labs/monitoring, engineering, statistics, India, FAQ
 ├── project/     Problem, architecture, data plan, safety/regulatory, validation plan
 ├── data/        Structured tables: shock classes, eFAST windows, performance, mimics,
 │                decision rules, scores, epidemiology, evidence, datasets, standards,

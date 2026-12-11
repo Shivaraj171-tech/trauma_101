@@ -17,3 +17,4 @@ The full text of the course as Markdown, readable directly on GitHub. Interactiv
 
 - [Glossary](./glossary.md) (69 terms)
 - [References](../notes/references.md)
+- [Handbook (deeper reference, 14 chapters)](../handbook/README.md)

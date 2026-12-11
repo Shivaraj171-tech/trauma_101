@@ -1,0 +1,8 @@
+trial,year,n,question,main_result,url
+CRASH-2,2010,20211,TXA vs placebo in bleeding trauma,Reduced death due to bleeding when given <=3 h (RR 0.72); harm after 3 h (RR 1.44) in timing analysis,https://pmc.ncbi.nlm.nih.gov/articles/PMC5282847
+PROPPR,2015,680,Plasma:platelet:RBC 1:1:1 vs 1:1:2,No difference in 24-h (12.7 vs 17.0%) or 30-day mortality (22.4 vs 26.1%); fewer exsanguination deaths at 24 h (9.2 vs 14.6%); more hemostasis (86 vs 78%),https://pubmed.ncbi.nlm.nih.gov/25647203/
+UK-REBOA,2023,90,ED REBOA + standard care vs standard care,90-day mortality 54% vs 42% (OR 1.58); stopped for harm,https://jamanetwork.com/journals/jama/fullarticle/2810757
+Holmes paediatric FAST RCT,2017,925,FAST vs no FAST in stable children with blunt torso trauma,"No difference in CT use, ED stay, missed injuries or charges",https://pmc.ncbi.nlm.nih.gov/articles/PMC5815005
+Cochrane chest US vs supine CXR,2020,1271,Pneumothorax diagnosis in trauma,US sensitivity 0.91 vs CXR 0.47; specificity 0.99 vs 1.00,https://pubmed.ncbi.nlm.nih.gov/32702777/
+Branney Morison pouch volume,1995,100,Minimum fluid volume detected,Mean 619 mL; 10% detected <400 mL; 97% sensitivity at 1 L,
+McKenney hemoperitoneum score,2001,,US score vs need for laparotomy,Score >=3: 87% needed therapeutic laparotomy,https://core.ac.uk/download/357346564.pdf

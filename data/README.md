@@ -17,6 +17,11 @@ Structured, machine-readable versions of the clinical and project facts used in 
 | `trauma_call_timeline.csv` | Minute-by-minute trauma team actions and the leader's reasoning |
 | `glossary.csv` | 69 clinical and technical terms |
 | `quiz_bank.csv` | 31 self-check questions with answers and explanations |
+| `aast_ois_2018.csv` | AAST 2018 organ injury grades for spleen, liver, kidney (imaging criteria, summarised) |
+| `tash_score.csv` | TASH score variables and points (Yücel 2006) |
+| `european_guideline_2023_key_targets.csv` | Key numeric targets and actions from the 2023 European bleeding guideline |
+| `key_trials.csv` | CRASH-2, PROPPR, UK-REBOA, paediatric FAST RCT, Cochrane chest US, detection-volume and score studies |
+| `india_road_accidents_2023.csv` | MoRTH 2023 headline figures |
 | `references.bib` | The 49 references from `notes/references.md` as BibTeX (`@misc`; complete the fields before use) |
 | `course_data.json` | All structured data embedded in the web course (`docs/index.html`) |
 

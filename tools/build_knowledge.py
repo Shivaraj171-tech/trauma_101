@@ -111,6 +111,6 @@ for n, art in enumerate(arts, 1):
 # glossary as its own file
 g = sorted(data['G'], key=lambda x: x[0].lower())
 open(os.path.join(OUT, 'glossary.md'), 'w').write('# Glossary\n\n' + table(['Term', 'Meaning'], g) + '\n[Index](./README.md)\n')
-index += ['', '- [Glossary](./glossary.md) (' + str(len(g)) + ' terms)', '- [References](../notes/references.md)', '']
+index += ['', '- [Glossary](./glossary.md) (' + str(len(g)) + ' terms)', '- [References](../notes/references.md)', '- [Handbook (deeper reference, 14 chapters)](../handbook/README.md)', '']
 open(os.path.join(OUT, 'README.md'), 'w').write('\n'.join(index))
 print('wrote', len(arts), 'chapters + glossary')
