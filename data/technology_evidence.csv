@@ -1,0 +1,13 @@
+domain,study,year,design,n,task,result,url
+physiological reserve,"Johnson et al., Shock 49(3):295-300",2018,"prospective, level I trauma centre",89,predict hemorrhage needing life-saving intervention,AUROC CRI 0.83 vs SBP 0.62,https://scholars.uthscsa.edu/en/publications/compensatory-reserve-index-performance-of-a-novel-monitoring-tech/
+physiological reserve,"Convertino et al., J Trauma Acute Care Surg 89:S169",2020,validation,285,dashboard thresholds for CRM,"green >=60, yellow 30-59, red <30",https://scholars.uthscsa.edu/en/publications/validating-clinical-threshold-values-for-a-dashboard-view-of-the-/
+physiological reserve,Transfusion 61 S1:S167-S173,2021,trauma cohort,205,CRM vs SBP and lactate,CRM identified need for LSI earlier,https://pubmed.ncbi.nlm.nih.gov/34269439/
+AI ultrasound,"Cheng et al., Front Med 8:707437",2021,"retrospective, single centre",,free fluid in Morison pouch (ResNet50-V2),"accuracy 94.1% validation, 91.4% test",https://pubmed.ncbi.nlm.nih.gov/34631730/
+AI ultrasound,"Leo et al., J Digit Imaging 36:2035-2050",2023,deep learning,,presence and location of hemoperitoneum on FAST,see paper,https://www.researchgate.net/publication/371386142
+AI ultrasound,PLOS ONE (landmark localisation),2026,prospective enrolment,218,localise FAST anatomic landmarks,"2,218 videos, 323,304 frames",https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0360536
+AI ultrasound,Bioengineering 13(5):550 (lightweight network),2026,animal (rabbit liver hemorrhage) dataset,,free-fluid detection,677 frames,https://doi.org/10.3390/bioengineering13050550
+AI ultrasound,BMC Med Imaging scoping review,2026,scoping review,21 studies,AI for trauma ultrasound,"mostly retrospective, single view",https://link.springer.com/article/10.1186/s12880-026-02603-w
+AI ultrasound,"Meta-analysis, PubMed 42143253",2026,systematic review and meta-analysis,,AI-assisted PoCUS for free fluid,pooled values not yet extracted,https://pubmed.ncbi.nlm.nih.gov/42143253/
+robotic ultrasound,"Semi-autonomous remote trauma assessment, IEEE BIBE",2019,phantom,,"compute FAST probe positions, avoid wounds",localisation ~0.94 +/- 0.18 cm,https://ieeexplore.ieee.org/document/8941790/
+robotic ultrasound,Autonomous eFAST by learning from demonstrations,,robot manipulator,,autonomous eFAST scanning,see paper,https://www.researchgate.net/publication/261353145
+robotic ultrasound,"Jiang, Salcudean, Navab, Med Image Anal",2023,review,,robotic ultrasound state of the art,,https://arxiv.org/abs/2307.05545v2

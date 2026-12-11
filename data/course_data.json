@@ -1,0 +1,1297 @@
+{
+ "steps": [
+  {
+   "t": "T −10 min",
+   "h": "Pre-alert and preparation",
+   "a": [
+    "Ambulance pre-alert received; trauma team activated on anatomical and physiological criteria",
+    "Team assembles before the patient arrives, introduces names and roles",
+    "Airway drugs drawn up, rapid infuser and blood ready, ultrasound switched on"
+   ],
+   "th": "Motorcyclist, high-speed collision, tachycardic en route. I am already thinking hemorrhage: who does the FAST, and is O-negative blood in the room?",
+   "r": [
+    "ttl",
+    "air",
+    "d1",
+    "d2",
+    "n1",
+    "n2",
+    "scr"
+   ]
+  },
+  {
+   "t": "T 0",
+   "h": "Hands-off ATMIST handover (about 30 s)",
+   "a": [
+    "Team silent; patient stays on the ambulance stretcher",
+    "Age, Time of injury, Mechanism, Injuries, Signs (vitals), Treatment given",
+    "Scribe writes it on the trauma board; resus clock started"
+   ],
+   "th": "Listen first. Mechanism and the vitals trend from the scene tell me how much blood may already be lost.",
+   "r": [
+    "para",
+    "ttl",
+    "scr"
+   ]
+  },
+  {
+   "t": "0–5 min",
+   "h": "Primary survey xABCDE, in parallel",
+   "a": [
+    "x: compress or tourniquet any exsanguinating external bleed",
+    "A–B: airway with C-spine protection; exclude tension pneumothorax",
+    "C: two large-bore IV or IO lines, bloods (crossmatch, gas with lactate and base deficit), look for the five places blood hides",
+    "Findings called out live to the team leader within 5 minutes of arrival"
+   ],
+   "th": "HR 128, BP 100/70, cool peripheries. BP is \"normal\" but this is not a normal patient: likely class III, still compensating.",
+   "r": [
+    "air",
+    "d1",
+    "d2",
+    "n1",
+    "n2",
+    "ttl",
+    "scr"
+   ]
+  },
+  {
+   "t": "3–8 min",
+   "h": "eFAST during C: where is the blood?",
+   "a": [
+    "Doctor 1 scans pericardial, RUQ, LUQ and pelvic windows, then both hemithoraces",
+    "Pelvic and chest radiographs or a portable equivalent; pelvic binder if a pelvic injury is suspected",
+    "Result called out: e.g. \"free fluid in Morison's pouch\""
+   ],
+   "th": "Positive RUQ with a falling pressure. The abdomen is the source. The question is no longer what, but how fast to theatre.",
+   "r": [
+    "d1",
+    "ttl",
+    "scr"
+   ]
+  },
+  {
+   "t": "5–10 min",
+   "h": "Resuscitate the bleeding, not the number",
+   "a": [
+    "Calculate the ABC score; if 2 or more, activate the massive transfusion protocol",
+    "Blood products rather than crystalloid (crystalloid limited to about 1 L)",
+    "Permissive hypotension until bleeding is controlled; tranexamic acid within 3 h of injury",
+    "Warm the patient: hypothermia worsens coagulopathy"
+   ],
+   "th": "ABC = 3 (SBP now 88, HR 128, FAST positive). Activate MTP, give TXA, call the surgeon to theatre.",
+   "r": [
+    "ttl",
+    "n1",
+    "n2",
+    "d2",
+    "scr"
+   ]
+  },
+  {
+   "t": "10–30 min",
+   "h": "Disposition: definitive hemorrhage control",
+   "a": [
+    "Unstable + FAST positive → emergency laparotomy",
+    "Responding + FAST positive → CT (targets of 15–30 min in some UK trauma systems)",
+    "Unstable + FAST negative → repeat FAST, look at pelvis and chest; consider angioembolization or REBOA",
+    "Team leader hands over formally; relatives informed"
+   ],
+   "th": "Every minute between recognition and the operating table is blood lost. Speed of recognition is the variable we control.",
+   "r": [
+    "ttl",
+    "d1",
+    "air",
+    "scr"
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "id": "ttl",
+   "x": 210,
+   "y": 330,
+   "n": "Team leader"
+  },
+  {
+   "id": "air",
+   "x": 210,
+   "y": 50,
+   "n": "Airway"
+  },
+  {
+   "id": "d1",
+   "x": 105,
+   "y": 150,
+   "n": "Doctor 1 (R)"
+  },
+  {
+   "id": "d2",
+   "x": 300,
+   "y": 200,
+   "n": "Doctor 2 (L)"
+  },
+  {
+   "id": "n1",
+   "x": 110,
+   "y": 225,
+   "n": "Nurse"
+  },
+  {
+   "id": "n2",
+   "x": 305,
+   "y": 262,
+   "n": "Nurse"
+  },
+  {
+   "id": "scr",
+   "x": 360,
+   "y": 330,
+   "n": "Scribe"
+  },
+  {
+   "id": "para",
+   "x": 65,
+   "y": 330,
+   "n": "Paramedics"
+  }
+ ],
+ "cls": [
+  {
+   "c": "I",
+   "lo": 0,
+   "hi": 15,
+   "ml": "< 750 mL",
+   "hr": "< 100",
+   "bp": "Normal",
+   "pp": "Normal or ↑",
+   "rr": "14–20",
+   "uo": "> 30 mL/h",
+   "cns": "Slightly anxious",
+   "bd": "0 to −2",
+   "bl": "Monitor"
+  },
+  {
+   "c": "II",
+   "lo": 15,
+   "hi": 30,
+   "ml": "750–1,500 mL",
+   "hr": "100–120",
+   "bp": "Normal",
+   "pp": "↓",
+   "rr": "20–30",
+   "uo": "20–30 mL/h",
+   "cns": "Mildly anxious",
+   "bd": "−2 to −6",
+   "bl": "Possible"
+  },
+  {
+   "c": "III",
+   "lo": 30,
+   "hi": 40,
+   "ml": "1,500–2,000 mL",
+   "hr": "120–140",
+   "bp": "↓",
+   "pp": "↓",
+   "rr": "30–40",
+   "uo": "5–15 mL/h",
+   "cns": "Anxious, confused",
+   "bd": "−6 to −10",
+   "bl": "Yes"
+  },
+  {
+   "c": "IV",
+   "lo": 40,
+   "hi": 101,
+   "ml": "> 2,000 mL",
+   "hr": "> 140",
+   "bp": "↓↓",
+   "pp": "↓",
+   "rr": "> 35",
+   "uo": "Negligible",
+   "cns": "Confused, lethargic",
+   "bd": "≤ −10",
+   "bl": "Massive transfusion protocol"
+  }
+ ],
+ "wins": [
+  {
+   "n": 1,
+   "x": 180,
+   "y": 185,
+   "lx": 200,
+   "ly": 180,
+   "lab": "Subxiphoid",
+   "t": "Pericardial (subxiphoid) window",
+   "q": "Pericardial effusion or tamponade",
+   "probe": "Below the xiphoid, aimed towards the left shoulder, using the liver as an acoustic window. Scanned first in penetrating chest trauma.",
+   "norm": "Pericardium is a bright line hugging the heart, with no gap.",
+   "pos": "Black (anechoic) band between the pericardial layers.",
+   "pit": "An epicardial fat pad can mimic a small effusion; get a second cardiac view when in doubt.",
+   "act": "Penetrating injury with effusion: cardiac injury is assumed. Straight to theatre for pericardial window or sternotomy.",
+   "draw": "heart"
+  },
+  {
+   "n": 2,
+   "x": 92,
+   "y": 225,
+   "lx": 40,
+   "ly": 262,
+   "lab": "RUQ",
+   "t": "Right upper quadrant: hepatorenal recess (Morison's pouch)",
+   "q": "Hemoperitoneum; also hemothorax above the diaphragm",
+   "probe": "10th–11th intercostal space just anterior to the mid-axillary line, marker towards the head; rotate between ribs to avoid rib shadow.",
+   "norm": "Liver and right kidney meet at a bright interface with no black stripe.",
+   "pos": "Black stripe between liver and kidney; check the caudal tip of the liver and inferior pole of the kidney, where small volumes collect first.",
+   "pit": "Perinephric fat, gallbladder or IVC can look dark; fluid volume below several hundred mL may not show. The most sensitive single view for peritoneal fluid.",
+   "act": "Unstable + positive: laparotomy. Stable + positive: CT.",
+   "draw": "ruq"
+  },
+  {
+   "n": 3,
+   "x": 268,
+   "y": 218,
+   "lx": 250,
+   "ly": 256,
+   "lab": "LUQ",
+   "t": "Left upper quadrant: splenorenal recess",
+   "q": "Hemoperitoneum around the spleen; left hemothorax",
+   "probe": "More posterior and higher than the RUQ view, near the posterior axillary line; the spleen is a smaller window.",
+   "norm": "Spleen and left kidney with no black space; diaphragm intact above.",
+   "pos": "Black fluid between spleen and kidney, or above the spleen under the diaphragm.",
+   "pit": "Look above the spleen as well as between spleen and kidney; stomach and colon gas can obscure the view.",
+   "act": "As for RUQ. Splenic injury is a common source in blunt trauma.",
+   "draw": "luq"
+  },
+  {
+   "n": 4,
+   "x": 180,
+   "y": 335,
+   "lx": 206,
+   "ly": 372,
+   "lab": "Pelvic",
+   "t": "Pelvic (suprapubic) window",
+   "q": "Free fluid in the rectovesical or rectouterine pouch",
+   "probe": "Just above the pubic symphysis, in transverse and sagittal planes; a full bladder helps.",
+   "norm": "Bladder appears as a black box with smooth walls and nothing dark behind it.",
+   "pos": "Black fluid behind or beside the bladder, often with angular edges.",
+   "pit": "Small physiological pelvic fluid in women of reproductive age; an empty bladder makes the view hard. Lay the patient flat, or fluid shifts to the pelvis.",
+   "act": "Integrated with other windows for disposition; pelvic fracture bleeding is often retroperitoneal and FAST-negative.",
+   "draw": "pelvis"
+  },
+  {
+   "n": 5,
+   "x": 118,
+   "y": 95,
+   "lx": 14,
+   "ly": 52,
+   "lab": "R thorax",
+   "t": "Right anterior thorax: pleural line",
+   "q": "Pneumothorax (and hemothorax from flank views)",
+   "probe": "Anterior chest, 2nd–3rd intercostal space mid-clavicular line, patient supine; air rises anteriorly.",
+   "norm": "Lung sliding: the pleural line shimmers with breathing. M-mode shows the \"seashore\" pattern.",
+   "pos": "No sliding; M-mode shows the \"barcode\" pattern. A lung point (where sliding starts and stops) is highly specific for pneumothorax.",
+   "pit": "Absent sliding is not always pneumothorax: splinting, bullae, right mainstem intubation, phrenic palsy, pleurodesis or prior thoracic disease.",
+   "act": "Tension physiology: immediate decompression; otherwise tube thoracostomy as indicated.",
+   "draw": "lung"
+  },
+  {
+   "n": 6,
+   "x": 242,
+   "y": 95,
+   "lx": 262,
+   "ly": 52,
+   "lab": "L thorax",
+   "t": "Left anterior thorax: pleural line",
+   "q": "Pneumothorax",
+   "probe": "As for the right side. Compare both sides, since one-sided absent sliding after intubation can mean right mainstem intubation.",
+   "norm": "Lung sliding and seashore pattern.",
+   "pos": "No sliding, barcode pattern, lung point.",
+   "pit": "As for the right side.",
+   "act": "As for the right side.",
+   "draw": "lung"
+  }
+ ],
+ "dmap": {
+  "sn": [
+   "Observation and serial examination",
+   "Negative eFAST does not exclude injury. Repeat FAST and examine again; CT if the mechanism or exam is concerning.",
+   1
+  ],
+  "sp": [
+   "Contrast-enhanced CT",
+   "Stable enough to scan: CT grades the solid-organ injury and may allow non-operative management or angioembolization.",
+   1
+  ],
+  "un": [
+   "Repeat FAST or CT; search other sources",
+   "Think of the five places blood hides: external, chest, abdomen, pelvis/retroperitoneum, long bones. Pelvic binder, chest X-ray, consider angioembolization or REBOA.",
+   0
+  ],
+  "up": [
+   "Emergency laparotomy",
+   "Unstable with intraperitoneal blood: the source is in the abdomen and needs surgical control now. Activate MTP.",
+   0
+  ],
+  "st": [
+   "Tube thoracostomy",
+   "Hemothorax or pneumothorax: chest drain, and monitor the drain output.",
+   1
+  ],
+  "ut": [
+   "Immediate decompression / tube thoracostomy",
+   "Tension physiology or massive hemothorax in an unstable patient; large initial or ongoing drain output may need thoracotomy.",
+   0
+  ],
+  "sc": [
+   "Urgent surgical review",
+   "Pericardial fluid after penetrating chest injury: cardiac injury is assumed until proven otherwise. Pericardial window or sternotomy.",
+   0
+  ],
+  "uc": [
+   "Theatre now: pericardial window / sternotomy",
+   "Tamponade physiology. Definitive surgical decompression; pericardiocentesis only as a bridge where theatre is not immediately available.",
+   0
+  ]
+ },
+ "cases": [
+  {
+   "n": "Blunt abdomen",
+   "st": [
+    {
+     "s": "34-year-old motorcyclist, high-speed collision. Arrived 40 min after injury, alert, complaining of left upper abdominal pain.",
+     "v": [
+      "HR 118",
+      "BP 108/78",
+      "RR 24",
+      "SpO₂ 97%",
+      "GCS 15"
+     ],
+     "q": "BP is normal. How worried should you be?",
+     "o": [
+      [
+       "Reassured: BP is normal",
+       0,
+       "SBP is a late sign. HR 118 with a narrowing pulse pressure suggests class II–III compensated hemorrhage."
+      ],
+      [
+       "Very: this looks like compensated shock",
+       1,
+       "Right. Tachycardia, tachypnoea and narrowed pulse pressure with a preserved SBP are the signature of compensation."
+      ]
+     ]
+    },
+    {
+     "s": "eFAST: free fluid in the splenorenal recess and around the spleen. Second set of vitals after 1 unit of blood.",
+     "v": [
+      "HR 126",
+      "BP 92/70",
+      "Lactate 4.8"
+     ],
+     "q": "Hemodynamics are worsening despite blood. Next step?",
+     "o": [
+      [
+       "CT abdomen to grade the splenic injury",
+       0,
+       "CT is for patients stable enough to scan. A transient or non-responder with positive FAST goes to theatre; the CT scanner is a dangerous place to deteriorate."
+      ],
+      [
+       "Emergency laparotomy, activate MTP, TXA",
+       1,
+       "Correct. Unstable plus positive FAST means laparotomy. ABC score is 2 (HR ≥ 120 and positive FAST), so MTP is indicated. TXA still falls within 3 hours."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Penetrating chest",
+   "st": [
+    {
+     "s": "22-year-old, single stab wound left parasternal, 4th intercostal space. Anxious, distended neck veins.",
+     "v": [
+      "HR 132",
+      "BP 84/66",
+      "SpO₂ 95%"
+     ],
+     "q": "Which eFAST view first?",
+     "o": [
+      [
+       "RUQ, the most sensitive view",
+       0,
+       "RUQ is the most sensitive view for peritoneal fluid, but in penetrating chest trauma the immediately lethal question is tamponade."
+      ],
+      [
+       "Subxiphoid pericardial view",
+       1,
+       "Right. Penetrating trauma starts at the cardiac view. Distended neck veins plus hypotension point to tamponade."
+      ]
+     ]
+    },
+    {
+     "s": "Subxiphoid view: anechoic pericardial effusion with a poorly filling right ventricle.",
+     "v": [
+      "HR 138",
+      "BP 78/60"
+     ],
+     "q": "Management?",
+     "o": [
+      [
+       "Large-volume crystalloid and observe",
+       0,
+       "Fluids buy minutes at most. The fluid around the heart is the problem and needs decompression."
+      ],
+      [
+       "Theatre now: pericardial window or sternotomy",
+       1,
+       "Correct. With pericardial effusion after penetrating injury, cardiac injury is assumed until proven otherwise."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Pelvic fracture",
+   "st": [
+    {
+     "s": "58-year-old pedestrian struck by a bus. Pelvic pain, leg length discrepancy. On beta-blockers.",
+     "v": [
+      "HR 96",
+      "BP 86/58",
+      "RR 28",
+      "GCS 14"
+     ],
+     "q": "HR is only 96. Is this patient bleeding much?",
+     "o": [
+      [
+       "Probably not: no real tachycardia",
+       0,
+       "Beta-blockers, age and pain management blunt the tachycardic response. Hypotension with a modest HR in an older patient on beta-blockers is a red flag."
+      ],
+      [
+       "Yes: beta-blockade masks tachycardia",
+       1,
+       "Right. HR alone misleads here, which is why reserve-type monitoring and base deficit are valuable."
+      ]
+     ]
+    },
+    {
+     "s": "eFAST: all abdominal windows negative. Pelvic X-ray: open-book pelvic fracture.",
+     "v": [
+      "HR 102",
+      "BP 80/52",
+      "Base deficit −9"
+     ],
+     "q": "FAST is negative but the patient is unstable. What now?",
+     "o": [
+      [
+       "Negative FAST: look elsewhere for the cause of hypotension",
+       0,
+       "Partly right, but the likely source is already known: pelvic bleeding is retroperitoneal and invisible to FAST."
+      ],
+      [
+       "Pelvic binder, MTP, angioembolization or preperitoneal packing",
+       1,
+       "Correct. Bind the pelvis, transfuse, and arrange definitive control: angioembolization in interventional radiology, or preperitoneal packing / REBOA by local protocol."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Occult bleed",
+   "st": [
+    {
+     "s": "27-year-old fit male, fall from 4 m, mild left flank pain. Looks well.",
+     "v": [
+      "HR 104",
+      "BP 128/80",
+      "SpO₂ 99%",
+      "GCS 15"
+     ],
+     "q": "First eFAST at 5 min is negative. Discharge to the ward?",
+     "o": [
+      [
+       "Yes: normal BP and a negative FAST",
+       0,
+       "A negative FAST does not exclude injury. Young fit patients compensate very well, and early bleeds may be below the detectable volume."
+      ],
+      [
+       "No: keep monitoring and repeat the FAST",
+       1,
+       "Right. Mechanism plus tachycardia warrants serial examination and repeat FAST."
+      ]
+     ]
+    },
+    {
+     "s": "At 25 min: repeat eFAST shows a thin stripe in the splenorenal recess. BP unchanged, HR 112. In an augmented system, the reserve monitor had shown a steady fall since arrival.",
+     "v": [
+      "HR 112",
+      "BP 124/82",
+      "Reserve trend ↓"
+     ],
+     "q": "What does this case show for your project?",
+     "o": [
+      [
+       "That SBP and single scans miss early bleeding",
+       1,
+       "Exactly the gap. Serial robotic scans plus a falling reserve trend could have flagged this patient earlier, ahead of the blood pressure. Management now: CT, as the patient is stable."
+      ],
+      [
+       "That FAST is useless",
+       0,
+       "FAST is highly specific and fast. The limitation is single, operator-dependent snapshots, which serial standardised scanning addresses."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "Q": {
+  "why": [
+   [
+    "Roughly what share of trauma deaths is attributed to hemorrhage?",
+    [
+     "About 5%",
+     "About 30–40%",
+     "About 90%"
+    ],
+    1,
+    "Kauvar et al. report hemorrhage as responsible for 30–40% of trauma mortality."
+   ],
+   [
+    "Which of the five places blood hides is largely invisible to FAST?",
+    [
+     "The pericardium",
+     "The pelvis and retroperitoneum",
+     "The hepatorenal recess"
+    ],
+    1,
+    "Retroperitoneal and pelvic-fracture bleeding sits behind the peritoneal lining and is poorly seen on FAST."
+   ],
+   [
+    "In the Indian multicentre study, what share of in-hospital trauma deaths was judged preventable?",
+    [
+     "About 10%",
+     "58%",
+     "90%"
+    ],
+    1,
+    "Roy et al. (2017) classified 58% of deaths as preventable."
+   ]
+  ],
+  "phys": [
+   [
+    "A patient has lost about 25% of blood volume. Systolic BP is most likely to be…",
+    [
+     "Markedly reduced",
+     "Still near normal",
+     "Unrecordable"
+    ],
+    1,
+    "Class II (15–30%): compensation usually holds SBP. That is why SBP is a poor early marker."
+   ],
+   [
+    "Which change keeps BP up when stroke volume falls?",
+    [
+     "Arteriolar constriction raising SVR, plus a faster heart rate",
+     "Lower heart rate",
+     "Vasodilation"
+    ],
+    0,
+    "MAP ≈ CO × SVR and CO = HR × SV: the body raises HR and SVR to offset the fall in SV."
+   ],
+   [
+    "Why does pulse pressure narrow early in hemorrhage?",
+    [
+     "Diastolic pressure rises as arterioles constrict",
+     "The heart stops",
+     "Hemoglobin falls"
+    ],
+    0,
+    "Vasoconstriction raises diastolic pressure while systolic is roughly maintained."
+   ],
+   [
+    "Which three conditions form the lethal triad?",
+    [
+     "Hypoxia, hypercapnia, hyperkalemia",
+     "Hypothermia, acidosis, coagulopathy",
+     "Fever, tachycardia, hypertension"
+    ],
+    1,
+    "They reinforce one another and the bleeding."
+   ]
+  ],
+  "signs": [
+   [
+    "HR 120, SBP 100. Shock index?",
+    [
+     "0.83",
+     "1.2",
+     "2.2"
+    ],
+    1,
+    "120 ÷ 100 = 1.2, above the commonly used warning level of about 1."
+   ],
+   [
+    "Why is hemoglobin a poor early marker of bleeding?",
+    [
+     "Whole blood is lost, so the concentration is unchanged at first",
+     "It rises in bleeding",
+     "It cannot be measured quickly"
+    ],
+    0,
+    "Concentration only falls after fluid shifts or IV fluids dilute the remaining blood."
+   ],
+   [
+    "A 70-year-old on beta-blockers has HR 88 and SBP 92 after a fall. Best interpretation?",
+    [
+     "Reassuring HR",
+     "The HR response may be blunted; take the hypotension seriously",
+     "Normal for age"
+    ],
+    1,
+    "Beta-blockade and age blunt tachycardia, so a modest HR can hide significant blood loss."
+   ]
+  ],
+  "team": [
+   [
+    "What does the \"x\" in xABCDE stand for?",
+    [
+     "X-ray",
+     "Exsanguinating external hemorrhage control",
+     "Extended FAST"
+    ],
+    1,
+    "ATLS 11 put catastrophic external bleeding control before airway."
+   ],
+   [
+    "During which letter of the primary survey is eFAST typically performed?",
+    [
+     "A",
+     "C",
+     "E"
+    ],
+    1,
+    "eFAST is an adjunct during C, circulation and hemorrhage control."
+   ],
+   [
+    "What happens during the ATMIST handover?",
+    [
+     "The team talks over the paramedics",
+     "A brief hands-off structured handover with the team silent",
+     "The patient goes straight to CT"
+    ],
+    1,
+    "Age, Time, Mechanism, Injuries, Signs, Treatment, delivered in about 30 seconds while the team listens."
+   ]
+  ],
+  "us": [
+   [
+    "An echo returns after 130 µs. Roughly how deep is the reflector?",
+    [
+     "~2 cm",
+     "~10 cm",
+     "~50 cm"
+    ],
+    1,
+    "1540 m/s × 130 µs ÷ 2 ≈ 0.10 m = 10 cm."
+   ],
+   [
+    "Fresh blood on ultrasound appears…",
+    [
+     "Anechoic (black)",
+     "Hyperechoic (bright)",
+     "Isoechoic"
+    ],
+    0,
+    "Fluid has few internal reflectors, so it is black."
+   ],
+   [
+    "You need fine detail of the pleural line just under the skin. Which probe?",
+    [
+     "Low-frequency curvilinear",
+     "High-frequency linear",
+     "None"
+    ],
+    1,
+    "Higher frequency gives better resolution at shallow depth."
+   ],
+   [
+    "What causes the black band behind a rib?",
+    [
+     "Posterior enhancement",
+     "Acoustic shadowing",
+     "Mirror artifact"
+    ],
+    1,
+    "Bone reflects or absorbs almost all the sound, so nothing returns from behind it."
+   ]
+  ],
+  "efast": [
+   [
+    "Why does free blood collect in Morison's pouch in a supine patient?",
+    [
+     "It is the most dependent space in the upper abdomen",
+     "The liver produces it",
+     "It is the most anterior space"
+    ],
+    0,
+    "Fluid runs to dependent potential spaces; the hepatorenal recess is one of them."
+   ],
+   [
+    "A negative FAST in a stable patient means…",
+    [
+     "No injury",
+     "Injury is not excluded; reassess, repeat and consider CT",
+     "Discharge"
+    ],
+    1,
+    "FAST is a rule-in test; small, early, retroperitoneal and hollow-organ injuries can be missed."
+   ],
+   [
+    "Absent lung sliding on one side after intubation may be…",
+    [
+     "Always pneumothorax",
+     "Right mainstem intubation, among other mimics",
+     "Normal"
+    ],
+    1,
+    "One-sided absent sliding can mean the tube is in the right mainstem bronchus."
+   ],
+   [
+    "Which window first in a penetrating precordial stab wound?",
+    [
+     "Pelvic",
+     "Subxiphoid cardiac",
+     "LUQ"
+    ],
+    1,
+    "Tamponade kills fastest, so the cardiac view comes first."
+   ],
+   [
+    "Where does free fluid collect in the female pelvis?",
+    [
+     "Rectovesical pouch",
+     "Rectouterine pouch (pouch of Douglas)",
+     "Morison's pouch"
+    ],
+    1,
+    "Behind the uterus; in men the equivalent space is the rectovesical pouch behind the bladder."
+   ],
+   [
+    "A young woman, stable, has a small amount of fluid only in the pelvis after a minor fall. Best interpretation?",
+    [
+     "Definite hemoperitoneum: theatre",
+     "Could be physiological fluid; interpret with vitals and mechanism, repeat scan or CT",
+     "Ignore it"
+    ],
+    1,
+    "Small physiological pelvic fluid is common around ovulation; ultrasound cannot tell fluid types apart."
+   ],
+   [
+    "How reliable is FAST in pregnant trauma patients?",
+    [
+     "More sensitive than usual",
+     "Less reliable; sensitivity is low in published series",
+     "Identical to non-pregnant"
+    ],
+    1,
+    "The gravid uterus distorts the pelvic view; reported sensitivities are low and studies are small."
+   ]
+  ],
+  "decide": [
+   [
+    "ABC score: penetrating wound, HR 130, SBP 110, FAST negative. Score?",
+    [
+     "1",
+     "2",
+     "3"
+    ],
+    1,
+    "Penetrating (1) + HR ≥ 120 (1) = 2: consider massive transfusion protocol."
+   ],
+   [
+    "Unstable patient, positive abdominal FAST. Next?",
+    [
+     "CT abdomen",
+     "Emergency laparotomy",
+     "Repeat FAST in 30 min"
+    ],
+    1,
+    "Unstable plus positive FAST goes to theatre; CT is for stable patients."
+   ],
+   [
+    "In CRASH-2, giving TXA more than 3 hours after injury…",
+    [
+     "Was as effective as early",
+     "Appeared to increase death due to bleeding",
+     "Was not studied"
+    ],
+    1,
+    "RR 1.44 when started after 3 hours."
+   ],
+   [
+    "Why is large-volume saline avoided?",
+    [
+     "It is expensive",
+     "It dilutes clotting factors, cools the patient and may dislodge clots",
+     "It is too slow"
+    ],
+    1,
+    "It worsens the lethal triad; blood products are preferred."
+   ]
+  ],
+  "tech": [
+   [
+    "Which module addresses retroperitoneal bleeding that FAST cannot see?",
+    [
+     "A: robotic eFAST",
+     "C: physiological reserve",
+     "None"
+    ],
+    1,
+    "A falling reserve with negative eFAST should prompt pelvic assessment and CT."
+   ],
+   [
+    "What is \"silent mode\" in a prospective study?",
+    [
+     "The device makes no noise",
+     "The system runs beside usual care but its output is hidden from the treating team",
+     "Patients are not told"
+    ],
+    1,
+    "It allows measuring accuracy without influencing care."
+   ],
+   [
+    "Strongest clinical argument for robotic serial eFAST?",
+    [
+     "Replacing the doctor",
+     "Standardised, repeatable scans that catch bleeds missed on a single early snapshot",
+     "Lower cost than CT"
+    ],
+    1,
+    "Sensitivity improves with repeat scanning and depends on operator skill."
+   ]
+  ]
+ },
+ "G": [
+  [
+   "Anechoic",
+   "Appears black on ultrasound because no echoes return; typical of fluid."
+  ],
+  [
+   "Angioembolization",
+   "Interventional radiology procedure that blocks a bleeding artery from inside the vessel via a catheter."
+  ],
+  [
+   "ATMIST",
+   "Structured prehospital handover: Age, Time, Mechanism, Injuries, Signs, Treatment."
+  ],
+  [
+   "AUROC",
+   "Area under the ROC curve: 0.5 = chance, 1.0 = perfect discrimination."
+  ],
+  [
+   "Base deficit",
+   "How far blood buffering base has fallen below normal; tracks the acidosis caused by poor tissue perfusion."
+  ],
+  [
+   "Compensated shock",
+   "Blood loss with preserved SBP, maintained by tachycardia and vasoconstriction."
+  ],
+  [
+   "Compensatory reserve",
+   "Estimate of how much more compensation the body has left before decompensation, derived from arterial waveform features (CRI/CRM)."
+  ],
+  [
+   "Crystalloid",
+   "Salt-based IV fluid such as saline. Carries no oxygen or clotting factors; now limited in hemorrhage."
+  ],
+  [
+   "Damage control resuscitation",
+   "Strategy for bleeding trauma: permissive hypotension, early balanced blood products, limited crystalloid, rapid hemorrhage control."
+  ],
+  [
+   "eFAST",
+   "Extended Focused Assessment with Sonography in Trauma: FAST plus the thoracic views."
+  ],
+  [
+   "GCS",
+   "Glasgow Coma Scale, 3–15: level of consciousness."
+  ],
+  [
+   "Hemodynamically unstable",
+   "Persistent hypotension or poor perfusion despite initial resuscitation."
+  ],
+  [
+   "Hemoperitoneum",
+   "Blood in the peritoneal (abdominal) cavity."
+  ],
+  [
+   "Hemothorax",
+   "Blood in the pleural space around the lung."
+  ],
+  [
+   "ISS",
+   "Injury Severity Score, 0–75: overall anatomical injury burden."
+  ],
+  [
+   "Lactate",
+   "Rises when tissues switch to anaerobic metabolism from poor oxygen delivery; a marker of shock."
+  ],
+  [
+   "Laparotomy",
+   "Surgical opening of the abdomen."
+  ],
+  [
+   "Lethal triad",
+   "Hypothermia, acidosis and coagulopathy, which reinforce one another in bleeding patients."
+  ],
+  [
+   "Massive transfusion",
+   "Commonly ≥ 10 units of packed red cells in 24 h."
+  ],
+  [
+   "MTP",
+   "Massive transfusion protocol: pre-agreed rapid delivery of blood products in fixed ratios."
+  ],
+  [
+   "Morison's pouch",
+   "Hepatorenal recess: the potential space between liver and right kidney."
+  ],
+  [
+   "NPV",
+   "Negative predictive value: probability a negative test is truly negative."
+  ],
+  [
+   "Pericardial window",
+   "Surgical opening of the pericardium to drain blood and relieve tamponade."
+  ],
+  [
+   "Permissive hypotension",
+   "Accepting lower than normal BP until bleeding is controlled, to avoid \"popping the clot\"."
+  ],
+  [
+   "Pulse pressure",
+   "Systolic minus diastolic pressure; narrows early in hemorrhage."
+  ],
+  [
+   "REBOA",
+   "Resuscitative Endovascular Balloon Occlusion of the Aorta: a balloon in the aorta temporarily stops bleeding below it."
+  ],
+  [
+   "Retroperitoneum",
+   "Space behind the abdominal cavity (kidneys, major vessels, pelvis); bleeding here is poorly seen on FAST."
+  ],
+  [
+   "Sensitivity",
+   "Proportion of true cases a test detects."
+  ],
+  [
+   "Shock index",
+   "Heart rate ÷ systolic BP; higher values suggest shock."
+  ],
+  [
+   "Specificity",
+   "Proportion of non-cases a test correctly calls negative."
+  ],
+  [
+   "Tamponade",
+   "Fluid in the pericardium compresses the heart and stops it filling."
+  ],
+  [
+   "Tube thoracostomy",
+   "Chest drain insertion."
+  ],
+  [
+   "TXA",
+   "Tranexamic acid: blocks clot breakdown (antifibrinolytic)."
+  ],
+  [
+   "Rectovesical pouch",
+   "In men, the space between bladder and rectum where pelvic free fluid collects."
+  ],
+  [
+   "Rectouterine pouch (pouch of Douglas)",
+   "In women, the space behind the uterus and in front of the rectum: the lowest point of the peritoneal cavity."
+  ],
+  [
+   "Vesico-uterine pouch",
+   "In women, the shallower space between bladder and uterus."
+  ],
+  [
+   "Seminal vesicles",
+   "Paired male glands behind the bladder that can mimic free fluid on ultrasound."
+  ],
+  [
+   "Physiological free fluid",
+   "A small normal amount of pelvic fluid in women, commonest around ovulation; not caused by injury."
+  ],
+  [
+   "Ascites",
+   "Abnormal fluid in the abdomen from liver, heart, kidney disease or cancer; looks like blood on ultrasound."
+  ],
+  [
+   "Gravid uterus",
+   "The pregnant uterus."
+  ],
+  [
+   "β-hCG",
+   "Pregnancy hormone; measured in blood or urine to detect pregnancy."
+  ],
+  [
+   "Left-lateral tilt",
+   "Tilting a late-pregnant patient to the left so the uterus does not compress the inferior vena cava and reduce blood return to the heart."
+  ],
+  [
+   "Epicardial fat pad",
+   "Fat in front of the heart that can mimic a small pericardial effusion."
+  ],
+  [
+   "Ectopic pregnancy",
+   "Pregnancy outside the uterus; can rupture and bleed into the pelvis without trauma."
+  ],
+  [
+   "Body habitus",
+   "Body build and size; affects how easily ultrasound reaches deep structures."
+  ],
+  [
+   "Preload",
+   "How much the heart fills before each beat; falls when blood is lost."
+  ],
+  [
+   "Afterload",
+   "The resistance the heart pumps against."
+  ],
+  [
+   "Frank–Starling mechanism",
+   "A more-filled heart ejects more blood per beat; less filling means less output."
+  ],
+  [
+   "Baroreceptors",
+   "Pressure sensors in the carotid sinus and aortic arch that drive the reflex response to bleeding."
+  ],
+  [
+   "Transcapillary refill",
+   "Movement of fluid from tissues into the bloodstream after blood loss; restores volume but dilutes hemoglobin."
+  ],
+  [
+   "Hypoperfusion",
+   "Inadequate blood flow to tissues; can exist with normal blood pressure (occult hypoperfusion)."
+  ],
+  [
+   "Fibrinolysis",
+   "The system that breaks down clots; switched on too early after major trauma."
+  ],
+  [
+   "Viscoelastic tests (TEG/ROTEM)",
+   "Bedside tests showing how a whole-blood clot forms and breaks down; guide blood product choice."
+  ],
+  [
+   "Capillary refill time",
+   "Time for colour to return after pressing the skin; over about 2 seconds suggests poor perfusion."
+  ],
+  [
+   "AMPLE",
+   "Allergies, Medications, Past history/pregnancy, Last meal, Events: the trauma history."
+  ],
+  [
+   "Closed-loop communication",
+   "Instruction to a named person, read back, then confirmed when done."
+  ],
+  [
+   "Piezoelectric",
+   "Material that vibrates when a voltage is applied and makes a voltage when vibrated; the probe crystals."
+  ],
+  [
+   "Acoustic impedance",
+   "Density × speed of sound in a tissue; echoes form where it changes."
+  ],
+  [
+   "Gain",
+   "Amplification of returning echoes on the ultrasound machine."
+  ],
+  [
+   "Speckle",
+   "Grainy texture of ultrasound images from scattered echoes."
+  ],
+  [
+   "Hemopericardium",
+   "Blood in the pericardial sac."
+  ],
+  [
+   "Beck’s triad",
+   "Low blood pressure, distended neck veins and muffled heart sounds: classic signs of tamponade."
+  ],
+  [
+   "Lung point",
+   "Where sliding lung meets non-sliding air; highly specific for pneumothorax."
+  ],
+  [
+   "Spine sign",
+   "Vertebrae visible above the diaphragm on ultrasound, suggesting hemothorax."
+  ],
+  [
+   "Responder / transient / non-responder",
+   "How BP behaves after initial resuscitation: stays up, rises then falls, or does not rise."
+  ],
+  [
+   "Damage control surgery",
+   "Abbreviated operation to stop bleeding and contamination, with definitive repair later."
+  ],
+  [
+   "Interventional radiology",
+   "Image-guided procedures through catheters, such as angioembolization."
+  ],
+  [
+   "External validation",
+   "Testing a model at a different hospital or population from where it was built."
+  ],
+  [
+   "Silent mode",
+   "The system runs on real patients but its output is hidden from clinicians during the study."
+  ]
+ ],
+ "RES": {
+  "heart": [
+   [
+    "5 Minute Sono: E-FAST",
+    "https://coreultrasound.com/efast"
+   ],
+   [
+    "ACEP Sonoguide: E-FAST",
+    "https://www.acep.org/sonoguide/basic/fast"
+   ],
+   [
+    "POCUS Atlas",
+    "http://www.thepocusatlas.com/"
+   ]
+  ],
+  "ruq": [
+   [
+    "5 Minute Sono: FAST abdominal",
+    "https://coreultrasound.com/?p=9038"
+   ],
+   [
+    "JoVE: FAST window by window",
+    "https://www.jove.com/v/65066"
+   ],
+   [
+    "POCUS Atlas",
+    "http://www.thepocusatlas.com/"
+   ]
+  ],
+  "luq": [
+   [
+    "5 Minute Sono: FAST abdominal",
+    "https://coreultrasound.com/?p=9038"
+   ],
+   [
+    "JoVE: FAST window by window",
+    "https://www.jove.com/v/65066"
+   ],
+   [
+    "POCUS Atlas",
+    "http://www.thepocusatlas.com/"
+   ]
+  ],
+  "pelvis": [
+   [
+    "5 Minute Sono: FAST abdominal",
+    "https://coreultrasound.com/?p=9038"
+   ],
+   [
+    "JoVE: FAST window by window",
+    "https://www.jove.com/v/65066"
+   ],
+   [
+    "POCUS Atlas",
+    "http://www.thepocusatlas.com/"
+   ]
+  ],
+  "lung": [
+   [
+    "5 Minute Sono: FAST thoracic",
+    "https://coreultrasound.com/?p=9044"
+   ],
+   [
+    "eFAST tutorial (YouTube)",
+    "https://www.youtube.com/watch?v=Yg78aU93SZE"
+   ],
+   [
+    "POCUS Atlas",
+    "http://www.thepocusatlas.com/"
+   ]
+  ]
+ },
+ "lanes": [
+  [
+   "Usual care",
+   [
+    [
+     0,
+     5,
+     "#6b7780",
+     "Primary survey"
+    ],
+    [
+     4,
+     9,
+     "#a3122a",
+     "eFAST (1 snapshot)"
+    ],
+    [
+     9,
+     30,
+     "#9a5b00",
+     "CT / theatre decision"
+    ]
+   ]
+  ],
+  [
+   "Module C",
+   [
+    [
+     0,
+     30,
+     "#0d5c63",
+     "Continuous reserve monitoring from arrival"
+    ]
+   ]
+  ],
+  [
+   "Modules A + B",
+   [
+    [
+     3,
+     8,
+     "#0d5c63",
+     "Robotic eFAST + AI"
+    ],
+    [
+     13,
+     16,
+     "#0d5c63",
+     "Repeat"
+    ],
+    [
+     23,
+     26,
+     "#0d5c63",
+     "Repeat"
+    ]
+   ]
+  ],
+  [
+   "Fusion output",
+   [
+    [
+     5,
+     30,
+     "#a3122a",
+     "Triage alert, ABC auto-score, MTP / TXA prompts"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,5 @@
+class,blood_loss_percent,blood_loss_ml_70kg,heart_rate,blood_pressure,pulse_pressure,respiratory_rate,urine_output,mental_state,base_deficit_meq_l,blood_products,source
+I,<15,< 750 mL,< 100,Normal,Normal or ↑,14–20,> 30 mL/h,Slightly anxious,0 to −2,Monitor,ATLS-derived tables (WikEM; PMC10241213); check ATLS 11 manual
+II,15-30,"750–1,500 mL",100–120,Normal,↓,20–30,20–30 mL/h,Mildly anxious,−2 to −6,Possible,ATLS-derived tables (WikEM; PMC10241213); check ATLS 11 manual
+III,30-40,"1,500–2,000 mL",120–140,↓,↓,30–40,5–15 mL/h,"Anxious, confused",−6 to −10,Yes,ATLS-derived tables (WikEM; PMC10241213); check ATLS 11 manual
+IV,>40,"> 2,000 mL",> 140,↓↓,↓,> 35,Negligible,"Confused, lethargic",≤ −10,Massive transfusion protocol,ATLS-derived tables (WikEM; PMC10241213); check ATLS 11 manual

@@ -1,0 +1,15 @@
+item,type,relevance,status_note,url
+IEC 60601-1,standard,general safety of medical electrical equipment,parent standard for the 60601 family,https://webstore.iec.ch/
+IEC 60601-2-37:2024,standard,basic safety and essential performance of ultrasonic diagnostic and monitoring equipment,"edition 3.0, July 2024; replaces 2007+A1:2015",https://webstore.iec.ch/publication/78093
+IEC 80601-2-77:2019 (+A1:2023),standard,robotically assisted surgical equipment; informative for a patient-contacting robot,revision under development; scope is surgical,https://committee.iso.org/sites/tc299/home/projects/published/iec-80601-2-772019.html
+ISO 14971,standard,risk management for medical devices,confirm current edition,https://www.iso.org/
+ISO 13485,standard,quality management system for medical devices,confirm current edition,https://www.iso.org/
+IEC 62304,standard,medical device software life cycle,confirm current edition,https://webstore.iec.ch/
+IEC 62366-1,standard,usability engineering,confirm current edition,https://webstore.iec.ch/
+"Medical Devices Rules, 2017 (India)",regulation,"risk classes A (low), B (low-moderate), C (moderate-high), D (high)",Class C/D manufacture licensed centrally,https://cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/
+CDSCO Guidance on Medical Device Software (CDSCO/MD/GD/MDSW/01/2026),guidance,classification and requirements for SaMD/SiMD incl. AI/ML,final guidance July 2026; software driving hardware takes the hardware class,https://www.cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/Guidance-document-on-Medical-Device-Software-under-MDR-2017.pdf
+ICMR National Ethical Guidelines (2017),guideline,ethics committee review of research on human participants,confirm with institutional ethics committee,https://ethics.ncdirindia.org/
+CTRI registration,registry,prospective clinical studies in India,register before enrolment,https://ctri.nic.in/
+"Digital Personal Data Protection Act, 2023",law,handling of patient data,confirm rules in force,https://www.meity.gov.in/
+STARD 2015,reporting guideline,diagnostic accuracy studies,,https://www.equator-network.org/reporting-guidelines/stard/
+TRIPOD+AI,reporting guideline,prediction models using machine learning,,https://www.equator-network.org/

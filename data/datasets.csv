@@ -1,0 +1,7 @@
+name,content,size,access_license,relevance,url
+VitalDB,"intraoperative vital signs incl. arterial pressure and PPG waveforms, clinical data","6,388 surgical cases",open; CC BY 4.0 (PhysioNet / AWS),develop and pretrain waveform-based reserve and hypotension models (not trauma),https://physionet.org/content/vitaldb/
+Barcelona SICU signals,"continuous ICU waveforms (ECG, PPG, invasive arterial pressure)","63,763 tracks",PhysioNet open access,external validation of waveform models,https://physionet.org/content/barcelona-sicu-signals/
+FAST landmark dataset (PLOS ONE 2026),FAST videos with organ landmarks,"218 subjects; 2,218 videos",check with authors,landmark localisation benchmark,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0360536
+Rabbit liver hemorrhage FAST frames (Bioengineering 2026),ultrasound frames with free fluid,677 frames,check with authors,pretraining for free-fluid detection,https://doi.org/10.3390/bioengineering13050550
+The POCUS Atlas,teaching clips including positive FAST,varies,free to view for education; not a training dataset without permission,human review and teaching,https://www.thepocusatlas.com/trauma-teaching
+Local prospective collection,"robot-acquired eFAST clips, waveforms, outcomes",to be planned,"IEC approval, consent, DPDP Act",primary development and validation data,

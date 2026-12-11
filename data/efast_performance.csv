@@ -1,0 +1,13 @@
+measure,population,value,source,url
+sensitivity,ED series (single estimate),75.8%,Review of FAST performance in the ED,https://pmc.ncbi.nlm.nih.gov/articles/PMC5536884
+sensitivity,multiple studies (range),85-96%,StatPearls NBK470479,https://www.ncbi.nlm.nih.gov/books/NBK470479/
+sensitivity,penetrating trauma (range),28-100%,StatPearls NBK470479 / ACEP Sonoguide,https://www.acep.org/sonoguide/basic/fast
+sensitivity,peritoneal free fluid,42%,WikEM EFAST exam,https://wikem.org/wiki/EFAST_exam
+sensitivity,"need for laparotomy, penetrating",about 50%,StatPearls NBK470479,https://www.ncbi.nlm.nih.gov/books/NBK470479/
+sensitivity,hypotensive patients,approaching 100%,StatPearls NBK470479,https://www.ncbi.nlm.nih.gov/books/NBK470479/
+sensitivity,general,73-96%,Madtown Sono (University of Wisconsin),https://madtownsono.emed.wisc.edu/efast-2/
+specificity,general,94-98%,Madtown Sono; WikEM,https://madtownsono.emed.wisc.edu/efast-2/
+detection threshold,in-vivo instillation study (2026),reliable only beyond ~1000 mL; hepatorenal recess most sensitive,PubMed 42658233,https://pubmed.ncbi.nlm.nih.gov/42658233/
+sensitivity,pregnant patients,61% (specificity 94.4%),Radiology 2004;233(2),https://pubs.rsna.org/doi/full/10.1148/radiol.2332031671
+sensitivity,pregnant patients (summary),about 11% for free fluid,AAST trauma in pregnancy,https://www.aast.org/
+pattern,children,positive scans most often in the pelvic view,Yale pediatric FAST teaching,https://medicine.yale.edu/media-player/fast-final-1/

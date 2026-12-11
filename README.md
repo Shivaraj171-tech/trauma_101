@@ -16,6 +16,8 @@ An ICMR-funded research project · teaching material, figures and research notes
 6. [Repository contents](#6-repository-contents)
 7. [Figures](#7-figures)
 
+**Start here:** [Knowledge base](knowledge/README.md) (10 chapters, read on GitHub) · [Project documents](project/README.md) (architecture, data, regulatory, validation) · [Data tables](data/README.md) (CSV/JSON/BibTeX) · [Interactive course](docs/index.html)
+
 ---
 
 ## 1. The problem
@@ -94,14 +96,21 @@ Bench & phantom  →  Healthy volunteers  →  Retrospective data  →  Prospect
 - **Approvals:** Institutional Ethics Committee (ICMR National Ethical Guidelines), CTRI registration, DPDP Act 2023, CDSCO device classification (to be confirmed locally).
 - **Reporting:** STARD (diagnostic accuracy) and TRIPOD+AI (prediction models).
 
+Full staged plan: [project/05-validation-plan.md](project/05-validation-plan.md). Standards and regulation: [project/04-safety-and-regulatory.md](project/04-safety-and-regulatory.md).
+
 ## 6. Repository contents
 
 ```
 trauma_101/
+├── knowledge/   The course as 10 Markdown chapters + glossary, readable on GitHub
+├── project/     Problem, architecture, data plan, safety/regulatory, validation plan
+├── data/        Structured tables: shock classes, eFAST windows, performance, mimics,
+│                decision rules, scores, epidemiology, evidence, datasets, standards,
+│                timeline, glossary, quiz bank, references.bib
 ├── docs/        Interactive course "Trauma hemorrhage for engineers" (10 lessons) + simulation video
 ├── figures/     Publication figures: SVG (editable) + PNG (3× resolution)
 ├── notes/       Research notes and reference list (49 sources)
-└── tools/       Scripts that generate and export the figures
+└── tools/       Scripts that generate the figures, data tables and Markdown chapters
 ```
 
 **The course** (`docs/index.html`): why bleeding kills · shock physiology · recognising bleeding · the trauma team · ultrasound basics · the eFAST exam · decisions and treatment · clinical cases · where robotics and AI fit · resources and glossary. It includes an interactive eFAST explorer, a blood-loss monitor simulator, an ABC-score calculator and a simulated robotic eFAST cycle. To host it, enable GitHub Pages from the `/docs` folder.

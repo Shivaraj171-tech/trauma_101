@@ -1,0 +1,51 @@
+{
+ "abc_score": {
+  "name": "Assessment of Blood Consumption (ABC) score",
+  "items": [
+   "Penetrating mechanism",
+   "SBP <= 90 mmHg in ED",
+   "HR >= 120 /min in ED",
+   "Positive FAST"
+  ],
+  "points_each": 1,
+  "threshold_consider_mtp": 2,
+  "massive_transfusion_definition": ">= 10 units red cells in 24 h (most common definition)",
+  "source": "https://www.mdcalc.com/calc/1228/abc-score-massive-transfusion"
+ },
+ "shock_index": {
+  "formula": "HR / SBP",
+  "normal_adult": "0.5-0.7",
+  "warning": "about 1 or above (one published MT screen uses SI >= 1)"
+ },
+ "compensatory_reserve_zones": {
+  "green": ">= 60%",
+  "yellow": "30-59%",
+  "red": "< 30%",
+  "source": "Convertino VA et al. J Trauma Acute Care Surg 2020;89:S169-S174 (n = 285)"
+ },
+ "tranexamic_acid_crash2": {
+  "dose": "1 g over 10 min, then 1 g over 8 h",
+  "death_due_to_bleeding_rr": {
+   "<= 3 h": [
+    0.72,
+    0.63,
+    0.83
+   ],
+   "> 3 h": [
+    1.44,
+    1.21,
+    1.84
+   ]
+  },
+  "trial": "n = 20,211; 274 hospitals; 40 countries",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5282847"
+ },
+ "physiology_reference_values": {
+  "blood_volume": "about 7% of body weight (~5 L at 70 kg)",
+  "capillary_refill_normal": "< ~2 s",
+  "urine_output_target_adult": "~0.5 mL/kg/h",
+  "lactate_abnormal": "> ~2 mmol/L",
+  "speed_of_sound_soft_tissue_m_s": 1540,
+  "note": "Standard teaching values; confirm with local protocols"
+ }
+}

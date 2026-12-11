@@ -1,0 +1,9 @@
+measure,value,population,source,url
+share of trauma deaths due to hemorrhage,30-40%,mixed (review),"Kauvar, Lefering & Wade, J Trauma 2006",https://apps.dtic.mil/sti/pdfs/ADA628017.pdf
+share of hemorrhage deaths before hospital,33-56%,mixed (review),"Kauvar, Lefering & Wade, J Trauma 2006",https://apps.dtic.mil/sti/pdfs/ADA628017.pdf
+in-hospital trauma deaths judged preventable,58%,"2,057 eligible deaths, 5 Indian urban hospitals","Roy et al., BMC Health Serv Res 2017;17:142",https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5314603/
+"preventable, mild ISS",71%,same,Roy et al. 2017,
+"preventable, moderate ISS",56%,same,Roy et al. 2017,
+"preventable, severe ISS",60%,same,Roy et al. 2017,
+"preventable, profound ISS",44%,same,Roy et al. 2017,
+acute traumatic coagulopathy on admission,up to ~30%,injured patients,Springer chapter citing Neal et al. 2015,https://link.springer.com/10.1007/978-3-319-52429-0_5
