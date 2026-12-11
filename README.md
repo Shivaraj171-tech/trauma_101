@@ -1,104 +1,127 @@
-# Trauma 101: early hemorrhage assessment in trauma
+<h1 align="center">Trauma 101</h1>
+<p align="center"><b>Robotic and AI-assisted system for early hemorrhage assessment in trauma care</b><br>
+An ICMR-funded research project · teaching material, figures and research notes</p>
 
-Original medical illustrations for a project on **robotic and AI-assisted early hemorrhage assessment in trauma care**. Every figure is available as an editable **SVG** and a high-resolution **PNG**, ready for papers, posters, slides and teaching.
-
----
-
-## Figure 1. Thoraco-abdominal anatomy and the eFAST windows
-
-![Anterior thoraco-abdominal anatomy with labelled organs and the six eFAST windows](figures/fig1_efast_windows_labelled.png)
-
-**What it shows.** An anterior (front) view of the chest and abdomen with the organs in their normal positions, and the six standard windows of the **extended Focused Assessment with Sonography in Trauma (eFAST)**:
-
-| # | Window | Looks for |
-|---|---|---|
-| 1 | Pericardial (subxiphoid) | Blood around the heart (hemopericardium, tamponade) |
-| 2 | Right upper quadrant: hepatorenal recess (Morison's pouch) | Free blood in the abdomen; blood above the diaphragm (hemothorax) |
-| 3 | Left upper quadrant: splenorenal recess | Free blood around the spleen; left hemothorax |
-| 4 | Pelvic (suprapubic) | Free blood behind the bladder |
-| 5 | Right anterior chest | Pneumothorax (absent lung sliding) |
-| 6 | Left anterior chest | Pneumothorax |
-
-**Key points it teaches.**
-- Each window sits over a space where free blood collects when the patient lies flat: between liver and right kidney, around the spleen, behind the bladder, inside the pericardial sac, and above the diaphragm.
-- The **kidneys and pancreas are retroperitoneal**: bleeding from them, and from pelvic fractures, stays behind the abdominal lining and is largely **invisible to FAST**.
-- Orientation follows the clinical convention: the patient's right is on the viewer's left.
-
-Files: [`SVG`](figures/fig1_efast_windows_labelled.svg) · [`PNG`](figures/fig1_efast_windows_labelled.png)
+<p align="center"><img src="figures/fig1_efast_windows_labelled.png" alt="Thoraco-abdominal anatomy with the six eFAST windows" width="820"></p>
 
 ---
 
-## Figure 2. Full-body anterior view, organs in situ
+## Contents
 
-<p align="center"><img src="figures/fig2_body_anterior.png" alt="Full-body anterior view with organs, faint skeleton and major vessels" width="360"></p>
-
-**What it shows.** An adult male figure (8-head proportions) with see-through skin revealing the lungs, heart and great vessels, liver and gallbladder, stomach, spleen, pancreas, kidneys, large and small intestine, bladder, faint skeleton (clavicles, ribs, sternum, pelvis, long bones) and the main arteries and veins of the limbs.
-
-**How to use it.** Unlabelled on purpose: add your own labels, markers or overlays, for example injury sites, the five places blood can hide (chest, abdomen, pelvis/retroperitoneum, long bones, external), or probe positions for a robotic scan plan.
-
-Files: [`SVG`](figures/fig2_body_anterior.svg) · [`PNG`](figures/fig2_body_anterior.png)
+1. [The problem](#1-the-problem)
+2. [Why bleeding is recognised late](#2-why-bleeding-is-recognised-late)
+3. [How bleeding is looked for today: eFAST](#3-how-bleeding-is-looked-for-today-efast)
+4. [What we are building](#4-what-we-are-building)
+5. [How it will be validated](#5-how-it-will-be-validated)
+6. [Repository contents](#6-repository-contents)
+7. [Figures](#7-figures)
 
 ---
 
-## Figure 3. The circulation as a control loop during hemorrhage
+## 1. The problem
 
-![Circulation drawn as a control loop: heart pump, arteries with pressure sensor, arteriole valves, venous reservoir, brainstem controller and a bleeding leak](figures/fig3_circulation_control_loop.png)
+**Bleeding is the leading preventable cause of early death after injury, and it is recognised too late.**
 
-**What it shows.** Why blood pressure stays normal while a patient bleeds, drawn as an engineering control system:
-
-| Control-system role | Body part |
+| | |
 |---|---|
-| Plant | Heart (pump), vessels (pipes), blood (fluid) |
-| Sensor | Baroreceptors in the carotid sinus and aortic arch |
-| Controller | Cardiovascular centres in the brainstem |
-| Actuators | Heart rate and force; arteriolar tone (systemic vascular resistance); venous tone |
-| Set point | Arterial pressure |
-| Disturbance | Bleeding: the leak |
+| **30–40%** | of trauma deaths are attributed to hemorrhage (Kauvar, Lefering & Wade, *J Trauma* 2006) |
+| **33–56%** | of those deaths happen before the patient reaches hospital (same source) |
+| **58%** | of in-hospital trauma deaths in five large Indian urban hospitals were judged preventable (Roy et al., *BMC Health Serv Res* 2017; 2,057 deaths) |
+| **< 3 h** | the window in which tranexamic acid reduces death from bleeding; started later it appears harmful (CRASH-2) |
 
-**Key point it teaches.** The controller holds pressure near its set point by spending physiological reserve: cardiac output = heart rate × stroke volume, and mean arterial pressure ≈ cardiac output × systemic vascular resistance. Systolic pressure therefore falls late (around 30–40% blood loss), which is why the project adds direct monitoring of **compensatory reserve**.
+In the Indian study, recurring causes of preventable death included missing or poorly followed hemorrhage-control protocols, prehospital delay and **delayed imaging**: problems of recognition and timing more than of surgical skill. Bleeding inside the chest, abdomen or pelvis (*non-compressible torso hemorrhage*) cannot be seen or pressed on from outside; it has to be **found** quickly and sent to the right procedure.
 
-Files: [`SVG`](figures/fig3_circulation_control_loop.svg) · [`PNG`](figures/fig3_circulation_control_loop.png)
+## 2. Why bleeding is recognised late
 
----
+<p align="center"><img src="figures/fig3_circulation_control_loop.png" alt="The circulation as a control loop during hemorrhage" width="720"></p>
 
-## Figure 4. How an ultrasound image of Morison's pouch is formed
+The circulation behaves like a closed-loop controller. Pressure sensors (**baroreceptors**) detect falling pressure; the **brainstem** raises heart rate and squeezes arterioles and veins to hold blood pressure at its set point. This compensation is lifesaving, but it hides blood loss:
 
-![Cross-section: probe on the skin sending a beam through fat, muscle and liver to blood in Morison's pouch and the kidney](figures/fig4_probe_cross_section.png)
+- **Systolic blood pressure stays near normal until roughly 30–40% of blood volume is lost** (ATLS class III), then falls abruptly.
+- Earlier signs (rising heart rate, narrowing pulse pressure, cool skin, rising lactate) are easily missed and are distorted by age, beta-blockers, fitness, pregnancy and pain.
+- A waveform-based **compensatory reserve** measure outperformed systolic pressure for identifying patients needing a life-saving intervention: AUROC **0.83 vs 0.62** (Johnson et al., *Shock* 2018; n = 89).
 
-**What it shows.** A cross-section under the probe at the right upper quadrant window: gel, skin, fat, muscle, liver, a layer of blood in Morison's pouch, and the kidney beneath. The probe sends pulses and listens for echoes from each boundary.
+**Implication:** a system that only watches blood pressure reacts after the patient has already decompensated.
 
-**Key points it teaches.**
-- Depth = speed of sound (1540 m/s in soft tissue) × echo time ÷ 2.
-- Fluid, including fresh blood, returns no echoes, so it appears **black (anechoic)** on the screen: the dark stripe between liver and kidney is what a positive scan looks like.
-- Gel removes air, which would otherwise reflect almost all the sound.
+## 3. How bleeding is looked for today: eFAST
 
-Files: [`SVG`](figures/fig4_probe_cross_section.svg) · [`PNG`](figures/fig4_probe_cross_section.png)
+<p align="center"><img src="figures/fig4_probe_cross_section.png" alt="Ultrasound probe and beam through liver to blood in Morison's pouch" width="720"></p>
 
----
+The **extended Focused Assessment with Sonography in Trauma (eFAST)** is a bedside ultrasound scan of six windows (Figure 1, top) performed during the circulation step of the ATLS 11 primary survey (xABCDE). Free blood is anechoic, so it shows as a **black stripe**, for example between liver and kidney in Morison's pouch.
 
-## Using the figures
+eFAST drives major decisions: an **unstable patient with a positive abdominal scan goes to theatre**, a stable one to CT, and a positive FAST is one of the four inputs to the ABC score for massive transfusion. But it has well-documented weaknesses:
 
-- **In a paper or thesis:** use the PNG (3× resolution) or convert the SVG to PDF/EPS for vector output. Suggested legend credit: *"Original illustration, trauma_101 project."*
-- **Editing:** open the SVG in Inkscape, Illustrator or Figma to change labels, colours or language.
-- **Accuracy:** the figures are schematic and not to scale; organ sizes and positions are approximate. Have the clinical team review any figure before publication.
+| Limitation | Evidence |
+|---|---|
+| Highly specific, but sensitivity varies widely | Specificity generally ≥ 94–98%; sensitivity reported from 28% to 100% depending on population and mechanism |
+| Misses small and early bleeds | Reliable detection only beyond ~1,000 mL in a 2026 in-vivo instillation study |
+| Operator-dependent | Accuracy depends on acquisition and interpretation skill and on body habitus |
+| Blind to retroperitoneal bleeding | Pelvic-fracture and kidney bleeding stays behind the peritoneum |
+| A single snapshot | Repeat scans increase yield, but clinicians rarely have time to rescan |
+| Less reliable in pregnancy | Reported sensitivity 61% (*Radiology* 2004) and lower in other series |
 
-### Regenerating
+## 4. What we are building
 
-```bash
-pip install playwright && python3 -m playwright install chromium   # needed only for PNG export
-python3 tools/gen_body5.py      # rebuilds the body and organ illustration
-python3 tools/make_figures.py   # writes figures/*.svg and figures/*.png
+A bedside system that **finds bleeding earlier and more consistently than a single, operator-dependent scan**, and that supports, rather than replaces, the trauma team leader.
+
+| Module | What it does | Clinical gap it closes |
+|---|---|---|
+| **A. Robotic eFAST acquisition** | Force-controlled probe placement at the six standard windows, registered to the body surface, avoiding wounds; repeatable every few minutes | Operator dependence; single snapshot |
+| **B. AI image interpretation** | View-quality check, anatomical landmark localisation, free-fluid detection and segmentation per window | Variable interpretation; small collections |
+| **C. Physiological reserve monitoring** | Continuous pulse-waveform (PPG / arterial) estimate of compensatory reserve, trended with HR, BP, shock index and lactate | Blood pressure is a late sign; retroperitoneal bleeding invisible to FAST |
+| **Fused triage output** | Bleeding probability and likely compartment; prompts for CT, theatre, massive transfusion and tranexamic acid; auto-filled ABC score | Delayed recognition and protocol variance |
+
+**Design requirements drawn from the clinical review**
+
+- Scan plans adapt to **sex, pregnancy and body habitus** (pelvic target, sagittal sweep, contact force).
+- AI training data balanced across male, female and pregnant patients, with known mimics (physiological pelvic fluid, seminal vesicles, ascites) as labelled negatives; accuracy reported per group.
+- Outputs say **"free fluid detected"**, never "blood", and flag low-confidence views as indeterminate.
+- The robot must share a crowded trauma bay safely and never block access to the chest or abdomen.
+
+**State of the art.** AI free-fluid detection (e.g. 91–94% accuracy on Morison's pouch, single centre) and robotic FAST positioning on phantoms have each been shown separately. We found **no integrated robotic eFAST + physiological-reserve system validated in trauma patients**; this will be confirmed by a formal systematic review.
+
+## 5. How it will be validated
+
+```
+Bench & phantom  →  Healthy volunteers  →  Retrospective data  →  Prospective (silent mode)  →  Interventional
+ force limits,       view adequacy,        archived clips and     runs beside usual care,      clinician-facing;
+ repeatability       tolerance             waveforms vs CT/OR     output hidden from team      time to hemorrhage control
 ```
 
-Organ shapes and positions are defined as landmark point lists in `tools/gen_body5.py`; edit them to refine the anatomy.
+- **Reference standard** (fixed before data collection): CT-confirmed hemorrhage, operative findings, angioembolization, or transfusion within a defined window.
+- **Endpoints:** sensitivity, specificity, NPV, AUROC for clinically significant hemorrhage; lead time over blood-pressure-based recognition.
+- **Approvals:** Institutional Ethics Committee (ICMR National Ethical Guidelines), CTRI registration, DPDP Act 2023, CDSCO device classification (to be confirmed locally).
+- **Reporting:** STARD (diagnostic accuracy) and TRIPOD+AI (prediction models).
 
-## Also in this repository
+## 6. Repository contents
 
-- [`docs/`](docs/): the interactive course *Trauma hemorrhage for engineers* (10 lessons, quizzes, cases, eFAST explorer, robotic-eFAST simulation). Open `docs/index.html`, or publish with GitHub Pages from the `/docs` folder.
-- [`notes/`](notes/): research notes and the reference list.
+```
+trauma_101/
+├── docs/        Interactive course "Trauma hemorrhage for engineers" (10 lessons) + simulation video
+├── figures/     Publication figures: SVG (editable) + PNG (3× resolution)
+├── notes/       Research notes and reference list (49 sources)
+└── tools/       Scripts that generate and export the figures
+```
 
-> **Not clinical guidance.** For research planning and teaching only.
+**The course** (`docs/index.html`): why bleeding kills · shock physiology · recognising bleeding · the trauma team · ultrasound basics · the eFAST exam · decisions and treatment · clinical cases · where robotics and AI fit · resources and glossary. It includes an interactive eFAST explorer, a blood-loss monitor simulator, an ABC-score calculator and a simulated robotic eFAST cycle. To host it, enable GitHub Pages from the `/docs` folder.
 
-## Licence
+## 7. Figures
 
-No licence has been chosen yet. Until one is added, all rights are reserved by the repository owner.
+| | Figure | Use |
+|---|---|---|
+| <img src="figures/fig1_efast_windows_labelled.png" width="200"> | **Fig. 1** Thoraco-abdominal anatomy with labelled organs and the six eFAST windows · [SVG](figures/fig1_efast_windows_labelled.svg) · [PNG](figures/fig1_efast_windows_labelled.png) | Methods / background figure |
+| <img src="figures/fig2_body_anterior.png" width="90"> | **Fig. 2** Full-body anterior view, organs in situ, unlabelled · [SVG](figures/fig2_body_anterior.svg) · [PNG](figures/fig2_body_anterior.png) | Base for custom annotation (injury sites, scan plans) |
+| <img src="figures/fig3_circulation_control_loop.png" width="200"> | **Fig. 3** The circulation as a control loop during hemorrhage · [SVG](figures/fig3_circulation_control_loop.svg) · [PNG](figures/fig3_circulation_control_loop.png) | Rationale for reserve monitoring |
+| <img src="figures/fig4_probe_cross_section.png" width="200"> | **Fig. 4** Probe and beam through liver to blood in Morison's pouch · [SVG](figures/fig4_probe_cross_section.svg) · [PNG](figures/fig4_probe_cross_section.png) | Ultrasound principle |
+
+All figures are original illustrations made for this project, schematic and not to scale. Suggested legend credit: *"Original illustration, trauma_101 project."* To regenerate:
+
+```bash
+pip install playwright && python3 -m playwright install chromium   # PNG export only
+python3 tools/gen_body5.py && python3 tools/make_figures.py
+```
+
+---
+
+<sub><b>Disclaimer.</b> For research planning and teaching only; not clinical guidance. Figures quoted above come from published abstracts and summaries (full list in <a href="notes/references.md">notes/references.md</a>) and should be checked against the full texts before formal citation. Clinical content is pending review by the project's clinical co-investigators.<br>
+<b>Licence.</b> No licence has been chosen yet; until one is added, all rights are reserved by the repository owner.</sub>
