@@ -1,65 +1,103 @@
-# Trauma 101: robotic and AI-assisted early hemorrhage assessment
+# Trauma 101: early hemorrhage assessment in trauma
 
-Teaching material, figures and research notes for an ICMR-funded project on **robotic and AI-assisted early hemorrhage assessment in trauma care**.
+Original medical illustrations for a project on **robotic and AI-assisted early hemorrhage assessment in trauma care**. Every figure is available as an editable **SVG** and a high-resolution **PNG**, ready for papers, posters, slides and teaching.
 
-The core idea: bleeding trauma patients compensate, keeping their blood pressure near normal until they suddenly decompensate. A system that combines **robotic eFAST ultrasound**, **AI interpretation of the scans**, and **physiological reserve monitoring** could flag bleeding earlier and more consistently than a single, operator-dependent scan.
+---
 
-> **Not clinical guidance.** This material is for research planning and self-learning. Clinical content should be reviewed by the project's clinical co-investigators before it is shared or published.
+## Figure 1. Thoraco-abdominal anatomy and the eFAST windows
 
-## What's in this repository
+![Anterior thoraco-abdominal anatomy with labelled organs and the six eFAST windows](figures/fig1_efast_windows_labelled.png)
 
-| Folder | Contents |
-|---|---|
-| [`docs/`](docs/) | The interactive course **"Trauma hemorrhage for engineers"**: ten lessons with diagrams, quizzes, clinical cases, an eFAST explorer and a robotic-eFAST simulation. A single self-contained `index.html` plus the simulation video. |
-| [`figures/`](figures/) | Standalone, publication-ready figures as editable **SVG** and high-resolution **PNG** (3× scale). |
-| [`tools/`](tools/) | Python scripts that generate the anatomy illustration and export the figures. |
-| [`notes/`](notes/) | Research notes: clinical background, evidence summary, open questions, and the full reference list. |
+**What it shows.** An anterior (front) view of the chest and abdomen with the organs in their normal positions, and the six standard windows of the **extended Focused Assessment with Sonography in Trauma (eFAST)**:
 
-## The course
-
-Open `docs/index.html` in any modern browser, or publish it with GitHub Pages (**Settings → Pages → Deploy from a branch → `main` / `/docs`**).
-
-| # | Lesson | Covers |
+| # | Window | Looks for |
 |---|---|---|
-| 1 | Why trauma bleeding kills | Epidemiology, trimodal death, five places blood hides, Indian data |
-| 2 | Shock physiology | CO = HR × SV, MAP ≈ CO × SVR, baroreflex control loop, shock classes, lethal triad |
-| 3 | Recognising bleeding | Bedside signs early to late, shock index, misleading patient groups, compensatory reserve |
-| 4 | The trauma team | Pre-alert, ATMIST, xABCDE (ATLS 11), roles, adjuncts, secondary survey |
-| 5 | Ultrasound basics | Pulse-echo physics, echogenicity, probes, artifacts, controls and probe movements |
-| 6 | The eFAST exam | Six windows, normal vs positive, performance, sex/pregnancy/age differences, mimics |
-| 7 | Decisions and treatment | Disposition, ABC score, damage control resuscitation, TXA, definitive hemorrhage control |
-| 8 | Clinical cases | Four guided cases |
-| 9 | Where robotics and AI fit | Gap-to-module mapping, simulation, evidence, validation pathway |
-| 10 | Resources | Courses, guidelines, glossary, references |
+| 1 | Pericardial (subxiphoid) | Blood around the heart (hemopericardium, tamponade) |
+| 2 | Right upper quadrant: hepatorenal recess (Morison's pouch) | Free blood in the abdomen; blood above the diaphragm (hemothorax) |
+| 3 | Left upper quadrant: splenorenal recess | Free blood around the spleen; left hemothorax |
+| 4 | Pelvic (suprapubic) | Free blood behind the bladder |
+| 5 | Right anterior chest | Pneumothorax (absent lung sliding) |
+| 6 | Left anterior chest | Pneumothorax |
 
-## Figures
+**Key points it teaches.**
+- Each window sits over a space where free blood collects when the patient lies flat: between liver and right kidney, around the spleen, behind the bladder, inside the pericardial sac, and above the diaphragm.
+- The **kidneys and pancreas are retroperitoneal**: bleeding from them, and from pelvic fractures, stays behind the abdominal lining and is largely **invisible to FAST**.
+- Orientation follows the clinical convention: the patient's right is on the viewer's left.
 
-| File | Description |
+Files: [`SVG`](figures/fig1_efast_windows_labelled.svg) · [`PNG`](figures/fig1_efast_windows_labelled.png)
+
+---
+
+## Figure 2. Full-body anterior view, organs in situ
+
+<p align="center"><img src="figures/fig2_body_anterior.png" alt="Full-body anterior view with organs, faint skeleton and major vessels" width="360"></p>
+
+**What it shows.** An adult male figure (8-head proportions) with see-through skin revealing the lungs, heart and great vessels, liver and gallbladder, stomach, spleen, pancreas, kidneys, large and small intestine, bladder, faint skeleton (clavicles, ribs, sternum, pelvis, long bones) and the main arteries and veins of the limbs.
+
+**How to use it.** Unlabelled on purpose: add your own labels, markers or overlays, for example injury sites, the five places blood can hide (chest, abdomen, pelvis/retroperitoneum, long bones, external), or probe positions for a robotic scan plan.
+
+Files: [`SVG`](figures/fig2_body_anterior.svg) · [`PNG`](figures/fig2_body_anterior.png)
+
+---
+
+## Figure 3. The circulation as a control loop during hemorrhage
+
+![Circulation drawn as a control loop: heart pump, arteries with pressure sensor, arteriole valves, venous reservoir, brainstem controller and a bleeding leak](figures/fig3_circulation_control_loop.png)
+
+**What it shows.** Why blood pressure stays normal while a patient bleeds, drawn as an engineering control system:
+
+| Control-system role | Body part |
 |---|---|
-| `fig1_efast_windows_labelled` | Anterior thoraco-abdominal anatomy with labelled organs and the six eFAST windows |
-| `fig2_body_anterior` | Full-body anterior view, organs in situ (unlabelled, for custom annotation) |
-| `fig3_circulation_control_loop` | The circulation as a control loop during hemorrhage (sensor, controller, actuators, leak) |
-| `fig4_probe_cross_section` | Probe and beam cross-section through skin, fat, muscle, liver, Morison's pouch and kidney |
+| Plant | Heart (pump), vessels (pipes), blood (fluid) |
+| Sensor | Baroreceptors in the carotid sinus and aortic arch |
+| Controller | Cardiovascular centres in the brainstem |
+| Actuators | Heart rate and force; arteriolar tone (systemic vascular resistance); venous tone |
+| Set point | Arterial pressure |
+| Disturbance | Bleeding: the leak |
 
-All figures are original illustrations made for this project. They are schematic and not to scale. Suggested legend credit: *"Original illustration, trauma_101 project."*
+**Key point it teaches.** The controller holds pressure near its set point by spending physiological reserve: cardiac output = heart rate × stroke volume, and mean arterial pressure ≈ cardiac output × systemic vascular resistance. Systolic pressure therefore falls late (around 30–40% blood loss), which is why the project adds direct monitoring of **compensatory reserve**.
 
-### Regenerating the figures
+Files: [`SVG`](figures/fig3_circulation_control_loop.svg) · [`PNG`](figures/fig3_circulation_control_loop.png)
+
+---
+
+## Figure 4. How an ultrasound image of Morison's pouch is formed
+
+![Cross-section: probe on the skin sending a beam through fat, muscle and liver to blood in Morison's pouch and the kidney](figures/fig4_probe_cross_section.png)
+
+**What it shows.** A cross-section under the probe at the right upper quadrant window: gel, skin, fat, muscle, liver, a layer of blood in Morison's pouch, and the kidney beneath. The probe sends pulses and listens for echoes from each boundary.
+
+**Key points it teaches.**
+- Depth = speed of sound (1540 m/s in soft tissue) × echo time ÷ 2.
+- Fluid, including fresh blood, returns no echoes, so it appears **black (anechoic)** on the screen: the dark stripe between liver and kidney is what a positive scan looks like.
+- Gel removes air, which would otherwise reflect almost all the sound.
+
+Files: [`SVG`](figures/fig4_probe_cross_section.svg) · [`PNG`](figures/fig4_probe_cross_section.png)
+
+---
+
+## Using the figures
+
+- **In a paper or thesis:** use the PNG (3× resolution) or convert the SVG to PDF/EPS for vector output. Suggested legend credit: *"Original illustration, trauma_101 project."*
+- **Editing:** open the SVG in Inkscape, Illustrator or Figma to change labels, colours or language.
+- **Accuracy:** the figures are schematic and not to scale; organ sizes and positions are approximate. Have the clinical team review any figure before publication.
+
+### Regenerating
 
 ```bash
-pip install playwright && python3 -m playwright install chromium   # only needed for PNG export
-python3 tools/gen_body5.py      # rebuilds the body + organ illustration (figures/_body5_defs.html)
+pip install playwright && python3 -m playwright install chromium   # needed only for PNG export
+python3 tools/gen_body5.py      # rebuilds the body and organ illustration
 python3 tools/make_figures.py   # writes figures/*.svg and figures/*.png
 ```
 
-`tools/gen_body5.py` builds the figure from anatomical landmark points (adult male, 8-head proportions) using smooth splines, with SVG lighting filters for shading. Edit the point lists there to adjust organ shapes or positions.
+Organ shapes and positions are defined as landmark point lists in `tools/gen_body5.py`; edit them to refine the anatomy.
 
-## Known limitations
+## Also in this repository
 
-- Illustrations are simplified; organ sizes and positions are approximate.
-- Simulation values (fluid volumes, bleed rates, AI probabilities, contact force) are illustrative, not measured.
-- Clinical cases are invented teaching scenarios.
-- The ATLS shock-class table follows tables derived from earlier ATLS editions; check against the ATLS 11th edition manual.
-- Some detailed explanatory text is standard teaching not tied to a specific source in the notes; it needs clinical review.
+- [`docs/`](docs/): the interactive course *Trauma hemorrhage for engineers* (10 lessons, quizzes, cases, eFAST explorer, robotic-eFAST simulation). Open `docs/index.html`, or publish with GitHub Pages from the `/docs` folder.
+- [`notes/`](notes/): research notes and the reference list.
+
+> **Not clinical guidance.** For research planning and teaching only.
 
 ## Licence
 
