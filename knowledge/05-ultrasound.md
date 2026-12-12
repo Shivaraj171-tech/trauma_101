@@ -60,6 +60,10 @@ High frequency (around 10–12 MHz), shallow, sharp rectangular image: the pleur
 
 **In the trauma bay**The scanning doctor adjusts depth and gain within seconds, rocks the probe between ribs to escape shadows, and asks for the patient's arm to be moved. These small manipulations are what make eFAST operator-dependent, and they are exactly the skills a robot has to learn or replace.
 
+<p align="center"><img src="../figures/fig5_pulse_echo_bmode.svg" alt="Animated: how the image is made. A pulse travels down, echoes return from each boundary, the A-mode trace builds, and the B-mode image fills in line by line. Blood is black because it has no internal reflectors." width="100%"></p>
+
+*Animated: how the image is made. A pulse travels down, echoes return from each boundary, the A-mode trace builds, and the B-mode image fills in line by line. Blood is black because it has no internal reflectors.*
+
 ### In depth: the physics and the controls
 
 #### How sound is made and received

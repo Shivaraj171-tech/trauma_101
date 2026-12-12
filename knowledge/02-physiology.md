@@ -84,6 +84,14 @@ This is why modern resuscitation avoids large volumes of crystalloid, keeps pati
 
 **In the trauma bay**A young patient with heart rate 120, blood pressure 115/90 and cool hands is treated as bleeding, even though the blood pressure looks fine. The team reads the narrow pulse pressure and the tachycardia as compensation, sends a blood gas for lactate and base deficit, and starts warming.
 
+<p align="center"><img src="../figures/fig9_shock_monitor.svg" alt="Animated: the monitor during progressive blood loss. HR rises, pulse pressure narrows and reserve falls while systolic pressure holds until about 30% loss. Illustrative values." width="100%"></p>
+
+*Animated: the monitor during progressive blood loss. HR rises, pulse pressure narrows and reserve falls while systolic pressure holds until about 30% loss. Illustrative values.*
+
+<p align="center"><img src="../figures/fig10_lethal_diamond.svg" alt="Animated: the lethal diamond. Hypothermia, acidosis, coagulopathy and low calcium each worsen bleeding, and bleeding worsens each." width="100%"></p>
+
+*Animated: the lethal diamond. Hypothermia, acidosis, coagulopathy and low calcium each worsen bleeding, and bleeding worsens each.*
+
 ### In depth: the physiology, term by term
 
 #### Blood volume and where it sits

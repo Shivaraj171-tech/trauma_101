@@ -76,6 +76,10 @@ The full descriptions are also in [`data/efast_windows.csv`](../data/efast_windo
 - **Findings:** see Chapter 5 (lung sliding, B-lines, lung pulse, lung point, M-mode).
 - **Probe:** linear is best for the pleura; curvilinear or phased array work with reduced depth.
 
+<p align="center"><img src="../figures/fig6_hemoperitoneum_spread.svg" alt="How the abdominal windows turn positive as free blood accumulates." width="100%"></p>
+
+*Animated figure. How the abdominal windows turn positive as free blood accumulates. PNG still: [`figures/fig6_hemoperitoneum_spread.png`](../figures/fig6_hemoperitoneum_spread.png).*
+
 ## 4.4 Quantifying hemoperitoneum
 
 ### How much fluid can be seen?

@@ -209,6 +209,18 @@ Detects fluid, not the injured organ; bowel injuries are mostly missed.
 
 **In the trauma bay**The scanning doctor calls the result as a short structured statement: "eFAST: positive RUQ, negative LUQ and pelvis, no pericardial fluid, sliding both sides." The team leader combines it with the hemodynamics to decide the next step, which is the subject of Lesson 7.
 
+<p align="center"><img src="../figures/fig6_hemoperitoneum_spread.svg" alt="Animated: where blood goes after a splenic injury, and how each abdominal window turns positive in turn. Volumes illustrative." width="100%"></p>
+
+*Animated: where blood goes after a splenic injury, and how each abdominal window turns positive in turn. Volumes illustrative.*
+
+<p align="center"><img src="../figures/fig7_lung_sliding_mmode.svg" alt="Animated: lung sliding vs pneumothorax on B-mode and M-mode (seashore vs barcode)." width="100%"></p>
+
+*Animated: lung sliding vs pneumothorax on B-mode and M-mode (seashore vs barcode).*
+
+<p align="center"><img src="../figures/fig11_tamponade.svg" alt="Animated: cardiac tamponade. Blood fills the pericardial sac and the right ventricle collapses in diastole." width="100%"></p>
+
+*Animated: cardiac tamponade. Blood fills the pericardial sac and the right ventricle collapses in diastole.*
+
 ### In depth: what each finding means
 
 #### Peritoneal cavity

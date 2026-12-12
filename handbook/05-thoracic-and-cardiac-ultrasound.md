@@ -30,6 +30,10 @@ And one is a hemorrhage source itself:
 | **Seashore sign** (M-mode) | Lines above the pleura ("waves"), granular pattern below ("sand") | Normal sliding |
 | **Barcode / stratosphere sign** (M-mode) | Horizontal lines throughout | No sliding — pneumothorax, or other causes of absent sliding |
 
+<p align="center"><img src="../figures/fig7_lung_sliding_mmode.svg" alt="Chest wall, B-mode and M-mode in normal lung (sliding, seashore sign) and pneumothorax (no sliding, barcode sign)." width="100%"></p>
+
+*Animated figure. Chest wall, B-mode and M-mode in normal lung (sliding, seashore sign) and pneumothorax (no sliding, barcode sign). PNG still: [`figures/fig7_lung_sliding_mmode.png`](../figures/fig7_lung_sliding_mmode.png).*
+
 ### Causes of absent sliding other than pneumothorax
 
 Apnoea, right mainstem intubation (left lung not ventilated), pleural adhesions (previous surgery/infection), severe emphysema/bullae, ARDS/contusion with reduced movement, phrenic nerve palsy. **Absent sliding is not specific; a lung point is.**
@@ -77,6 +81,10 @@ Ultrasound detects much smaller effusions than a supine chest X-ray (figures of 
 | **Respiratory variation in mitral/tricuspid inflow (Doppler)** | Echocardiographic correlate of pulsus paradoxus; not done in eFAST |
 
 Clinical signs (Beck's triad: hypotension, distended neck veins, muffled heart sounds) are classically described but are often absent or unreliable in a noisy trauma bay; distended neck veins are absent if the patient is also hypovolaemic.
+
+<p align="center"><img src="../figures/fig11_tamponade.svg" alt="Blood collecting in the pericardial sac and right-ventricular diastolic collapse on the subxiphoid view." width="100%"></p>
+
+*Animated figure. Blood collecting in the pericardial sac and right-ventricular diastolic collapse on the subxiphoid view. PNG still: [`figures/fig11_tamponade.png`](../figures/fig11_tamponade.png).*
 
 ### 5.4.3 Cardiac activity in arrest
 

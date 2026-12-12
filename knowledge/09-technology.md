@@ -83,6 +83,10 @@ No integrated robotic eFAST plus physiological reserve system validated in traum
 
 **Reference standard:** CT-confirmed hemorrhage, operative findings, angioembolization, or transfusion within a fixed window, defined before data collection. **Endpoints:** sensitivity, specificity, NPV, AUROC, and lead time over SBP-based recognition. **Approvals to verify locally:** Institutional Ethics Committee under ICMR guidelines, CTRI registration, DPDP Act 2023, and CDSCO device classification.
 
+<p align="center"><img src="../figures/fig8_robotic_efast_sequence.svg" alt="Animated concept: a robot arm carries the probe through the six eFAST windows under force control while the clinician supervises. Synthetic images." width="100%"></p>
+
+*Animated concept: a robot arm carries the probe through the six eFAST windows under force control while the clinician supervises. Synthetic images.*
+
 ### In depth: the language of evaluating a diagnostic system
 
 Sensitivity is the proportion of patients with the condition whom the test detects; specificity is the proportion without it whom the test correctly calls negative. Positive predictive value (PPV) and negative predictive value (NPV) are the probabilities that a positive or negative result is correct; they depend on how common the condition is in the population tested (prevalence). The ROC curve plots sensitivity against 1 − specificity across all thresholds, and the area under it (AUROC) summarises discrimination. Calibration checks whether predicted probabilities match observed rates.

@@ -4,6 +4,8 @@ An ICMR-funded research project · teaching material, figures and research notes
 
 <p align="center"><img src="figures/fig1_efast_windows_labelled.png" alt="Thoraco-abdominal anatomy with the six eFAST windows" width="820"></p>
 
+<p align="center"><img src="figures/fig8_robotic_efast_sequence.svg" alt="Animated concept: robotic eFAST through six windows" width="820"><br><sub>Animated concept: the robot carries the probe through the six eFAST windows while the clinician supervises.</sub></p>
+
 ---
 
 ## Contents
@@ -46,6 +48,8 @@ The circulation behaves like a closed-loop controller. Pressure sensors (**baror
 
 **Implication:** a system that only watches blood pressure reacts after the patient has already decompensated.
 
+<p align="center"><img src="figures/fig9_shock_monitor.svg" alt="Animated: the monitor during progressive blood loss" width="820"><br><sub>Fig. 9 (animated). Heart rate rises and pulse pressure narrows while systolic pressure holds until about 30% loss. Illustrative values.</sub></p>
+
 ## 3. How bleeding is looked for today: eFAST
 
 <p align="center"><img src="figures/fig4_probe_cross_section.png" alt="Ultrasound probe and beam through liver to blood in Morison's pouch" width="720"></p>
@@ -62,6 +66,8 @@ eFAST drives major decisions: an **unstable patient with a positive abdominal sc
 | Blind to retroperitoneal bleeding | Pelvic-fracture and kidney bleeding stays behind the peritoneum |
 | A single snapshot | Repeat scans increase yield, but clinicians rarely have time to rescan |
 | Less reliable in pregnancy | Reported sensitivity 61% (*Radiology* 2004) and lower in other series |
+
+<p align="center"><img src="figures/fig6_hemoperitoneum_spread.svg" alt="Animated: splenic bleed filling the peritoneal recesses" width="820"><br><sub>Fig. 6 (animated). Blood spreads through the recesses; each window turns positive at a different time, which is why all windows and repeat scans matter.</sub></p>
 
 ## 4. What we are building
 
@@ -127,11 +133,29 @@ trauma_101/
 | <img src="figures/fig3_circulation_control_loop.png" width="200"> | **Fig. 3** The circulation as a control loop during hemorrhage (isometric; animated SVG, static PNG) · [SVG](figures/fig3_circulation_control_loop.svg) · [PNG](figures/fig3_circulation_control_loop.png) | Rationale for reserve monitoring |
 | <img src="figures/fig4_probe_cross_section.png" width="200"> | **Fig. 4** Probe and beam through liver to blood in Morison's pouch · [SVG](figures/fig4_probe_cross_section.svg) · [PNG](figures/fig4_probe_cross_section.png) | Ultrasound principle |
 
+### Animated figures
+
+These play directly on GitHub and in the course. Each has a static PNG for papers and slides.
+
+| | Figure | Use |
+|---|---|---|
+| <img src="figures/fig5_pulse_echo_bmode.svg" width="220"> | **Fig. 5** How an ultrasound image is made: pulse, echoes, A-mode, B-mode build-up (isometric tissue block, realistic RUQ scan) · [SVG](figures/fig5_pulse_echo_bmode.svg) · [PNG](figures/fig5_pulse_echo_bmode.png) | Teaching; methods background |
+| <img src="figures/fig6_hemoperitoneum_spread.svg" width="220"> | **Fig. 6** Where blood goes: splenic bleed filling the recesses, with LUQ/pelvic/RUQ windows turning positive · [SVG](figures/fig6_hemoperitoneum_spread.svg) · [PNG](figures/fig6_hemoperitoneum_spread.png) | Why serial scans and all windows matter |
+| <img src="figures/fig7_lung_sliding_mmode.svg" width="220"> | **Fig. 7** Lung sliding vs pneumothorax: chest wall, B-mode, M-mode (seashore vs barcode) · [SVG](figures/fig7_lung_sliding_mmode.svg) · [PNG](figures/fig7_lung_sliding_mmode.png) | Thoracic eFAST; AI lung-sliding task |
+| <img src="figures/fig8_robotic_efast_sequence.svg" width="220"> | **Fig. 8** Robotic eFAST concept: arm carries the probe through six windows; live image, checklist, force gauge · [SVG](figures/fig8_robotic_efast_sequence.svg) · [PNG](figures/fig8_robotic_efast_sequence.png) | Project concept / proposal figure |
+| <img src="figures/fig9_shock_monitor.svg" width="220"> | **Fig. 9** Compensated to decompensated shock on the monitor, with trend curves across ATLS classes · [SVG](figures/fig9_shock_monitor.svg) · [PNG](figures/fig9_shock_monitor.png) | Rationale for physiological reserve (Module C) |
+| <img src="figures/fig10_lethal_diamond.svg" width="220"> | **Fig. 10** The lethal diamond (isometric): hypothermia, acidosis, coagulopathy, hypocalcaemia · [SVG](figures/fig10_lethal_diamond.svg) · [PNG](figures/fig10_lethal_diamond.png) | Damage control resuscitation background |
+| <img src="figures/fig11_tamponade.svg" width="220"> | **Fig. 11** Cardiac tamponade: pericardial blood and RV diastolic collapse on the subxiphoid view · [SVG](figures/fig11_tamponade.svg) · [PNG](figures/fig11_tamponade.png) | Pericardial window; obstructive shock |
+
+The ultrasound panels are synthetic images drawn from shapes and noise (tools/us_render.py), not patient scans.
+
 All figures are original illustrations made for this project, schematic and not to scale. Suggested legend credit: *"Original illustration, trauma_101 project."* To regenerate:
 
 ```bash
 pip install playwright && python3 -m playwright install chromium   # PNG export only
 python3 tools/gen_body5.py && python3 tools/make_figures.py && python3 tools/gen_circulation.py
+for f in tools/gen_fig*.py; do python3 "$f"; done          # animated figures 5-11
+python3 tools/embed_anim_figures.py && python3 tools/build_knowledge.py   # update course + chapters
 ```
 
 ---

@@ -23,6 +23,10 @@
 2. Echoes return from interfaces; the time gives depth, the amplitude gives brightness.
 3. Many scan lines side by side build a 2D **B-mode** (brightness mode) image, tens of frames per second.
 
+<p align="center"><img src="../figures/fig5_pulse_echo_bmode.svg" alt="Pulse, echoes, A-mode and line-by-line B-mode build-up through skin, fat, muscle, liver, blood in Morison’s pouch and kidney." width="100%"></p>
+
+*Animated figure. Pulse, echoes, A-mode and line-by-line B-mode build-up through skin, fat, muscle, liver, blood in Morison’s pouch and kidney. PNG still: [`figures/fig5_pulse_echo_bmode.png`](../figures/fig5_pulse_echo_bmode.png).*
+
 ### Resolution
 
 | Type | What it is | Set by |

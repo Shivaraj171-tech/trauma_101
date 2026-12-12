@@ -19,6 +19,10 @@ Old approach: large volumes of crystalloid to "normalise" blood pressure, then d
 5. **Prevent hypothermia.**
 6. **Damage control surgery**: short operation to stop bleeding and contamination, then ICU for physiology correction, then definitive repair later.
 
+<p align="center"><img src="../figures/fig10_lethal_diamond.svg" alt="Why damage control resuscitation targets temperature, acidosis, clotting and calcium together." width="100%"></p>
+
+*Animated figure. Why damage control resuscitation targets temperature, acidosis, clotting and calcium together. PNG still: [`figures/fig10_lethal_diamond.png`](../figures/fig10_lethal_diamond.png).*
+
 ## 6.2 Sequence in the trauma bay (xABCDE)
 
 | Step | Focus | Typical actions |

@@ -79,6 +79,10 @@ In a supine adult, free intraperitoneal fluid moves under gravity and along the 
 | **Rectouterine pouch (pouch of Douglas)** (women) | Between the uterus and the rectum; the most dependent peritoneal space in a supine woman | Pelvic window |
 | **Vesicouterine pouch** (women) | Between the bladder and the uterus | Pelvic window (shallower) |
 
+<p align="center"><img src="../figures/fig6_hemoperitoneum_spread.svg" alt="A splenic bleed filling the left subphrenic space, splenorenal recess, gutters, pelvis and Morison’s pouch, with matching synthetic LUQ, pelvic and RUQ windows. Volumes illustrative." width="100%"></p>
+
+*Animated figure. A splenic bleed filling the left subphrenic space, splenorenal recess, gutters, pelvis and Morison’s pouch, with matching synthetic LUQ, pelvic and RUQ windows. Volumes illustrative. PNG still: [`figures/fig6_hemoperitoneum_spread.png`](../figures/fig6_hemoperitoneum_spread.png).*
+
 **Flow paths.** The phrenicocolic ligament on the left partly blocks flow from the left upper quadrant down the left gutter, so blood from a splenic injury tends to collect first around the spleen and under the left diaphragm, then cross to the right. The right paracolic gutter is wider and connects the hepatorenal recess with the pelvis. In the supine position, the hepatorenal recess and the pelvis are the most dependent sites.
 
 **Current evidence on where fluid appears first:** a 2017 study of positive FAST scans found the **caudal edge of the liver (the liver tip and upper right paracolic gutter)** to be the single most sensitive sub-area, more than Morison's pouch itself (Lobo et al., West J Emerg Med 2017). Practical consequence for the robot and the AI: **the RUQ view must include a sweep down to the liver tip**, not only a still image of the hepatorenal interface.

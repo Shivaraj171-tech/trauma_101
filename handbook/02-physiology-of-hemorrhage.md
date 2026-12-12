@@ -79,6 +79,10 @@ Stroke volume depends on how much the ventricle fills (preload). Less venous ret
 | Brain perfusion falling | Anxiety → confusion → reduced consciousness |
 | Anaerobic metabolism | Raised lactate; base deficit; rapid breathing (compensating for acidosis) |
 
+<p align="center"><img src="../figures/fig9_shock_monitor.svg" alt="The bedside monitor and trend curves across ATLS classes: heart rate rises, pulse pressure narrows and reserve falls before systolic pressure drops. Illustrative values." width="100%"></p>
+
+*Animated figure. The bedside monitor and trend curves across ATLS classes: heart rate rises, pulse pressure narrows and reserve falls before systolic pressure drops. Illustrative values. PNG still: [`figures/fig9_shock_monitor.png`](../figures/fig9_shock_monitor.png).*
+
 **Why systolic pressure falls late:** MAP ≈ CO × SVR. As CO falls, SVR rises in proportion and holds MAP. Systolic pressure falls only when vasoconstriction can no longer keep pace, typically around 30% blood loss (ATLS class III). The **shape** of the arterial waveform and the **pulse pressure** change much earlier, which is the physiological basis for waveform-based reserve monitoring (Section 2.7).
 
 ### 2.4.5 The paradoxical bradycardia
@@ -119,6 +123,10 @@ Iatrogenic contributors: dilution by crystalloids, hypothermia, acidosis, hypoca
 | **Acidosis** | pH < 7.2 ⚠ verify | Enzyme activity falls sharply |
 | **Coagulopathy** | PT ratio > 1.2 (> 1.5 severe) per European guideline text | More bleeding → more shock → worse acidosis and cooling |
 | **Hypocalcaemia** (the "diamond") | Ionised Ca below the normal range, ~1.1 mmol/L ⚠ verify lab range | Calcium is a cofactor for clotting and for heart and vessel contraction; citrate in blood products binds it |
+
+<p align="center"><img src="../figures/fig10_lethal_diamond.svg" alt="The lethal diamond and the guideline actions that break it." width="100%"></p>
+
+*Animated figure. The lethal diamond and the guideline actions that break it. PNG still: [`figures/fig10_lethal_diamond.png`](../figures/fig10_lethal_diamond.png).*
 
 The four reinforce each other. This is why the guideline recommends early rewarming to 36–37 °C (Rec. 18) and keeping ionised calcium normal, especially during massive transfusion (Rec. 31).
 

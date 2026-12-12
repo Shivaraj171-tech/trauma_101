@@ -34,6 +34,10 @@
 5. **Sweep:** controlled fan or slide through the space; record a clip with probe poses.
 6. **Repeat** for each window; return to a safe pose.
 
+<p align="center"><img src="../figures/fig8_robotic_efast_sequence.svg" alt="Concept: depth camera plans the windows; the arm places the probe under force control; the clinician approves each window. Synthetic images." width="100%"></p>
+
+*Animated figure. Concept: depth camera plans the windows; the arm places the probe under force control; the clinician approves each window. Synthetic images. PNG still: [`figures/fig8_robotic_efast_sequence.png`](../figures/fig8_robotic_efast_sequence.png).*
+
 ### 11.2.3 Control
 
 | Topic | Notes |

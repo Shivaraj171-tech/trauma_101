@@ -72,6 +72,10 @@ INJECT = {  # (selector text to replace, markdown)
 }
 
 def clean(art, key):
+    for fg in art.select('figure.anim'):
+        cap = fg.figcaption.get_text(' ', strip=True) if fg.figcaption else ''
+        rep = f'\n<p align="center"><img src="../figures/{fg["data-name"]}.svg" alt="{cap}" width="100%"></p>\n\n*{cap}*\n'
+        fg.replace_with(BeautifulSoup(f'<div data-md="1">@@MD{len(MDS)}@@</div>', 'html.parser')); MDS.append(rep)
     for sel, rep in INJECT.get(key, []):
         if sel == 'circ': el = art.find('svg', attrs={'aria-label': re.compile('Animated isometric')})
         elif sel == '#__body5': el = art.find('svg', attrs={'aria-label': re.compile('five places')})
