@@ -83,7 +83,7 @@ Structured versions: [`data/aast_ois_2018.csv`](../data/aast_ois_2018.csv).
 | Vertical shear (VS) | Fall from height onto legs | High |
 | Combined | | |
 
-The **WSES** and other classifications combine anatomy with hemodynamics ⚠ verify. Key facts for the project: pelvic bleeding is **retroperitoneal** (FAST cannot see it), is mainly **venous** (≈ 80–90% often quoted ⚠ verify), and is treated with binder, packing, external fixation and angioembolisation for arterial sources.
+The **WSES** and other classifications combine anatomy with hemodynamics ⚠ verify. Key facts for the project: pelvic bleeding is **retroperitoneal** (FAST cannot see it), is mainly **venous or from bone surfaces** (about 80–90% in reviews; arterial bleeding is more common in patients who stay unstable), and is treated with binder, packing, external fixation and angioembolisation for arterial sources.
 
 ## 7.5 Other injuries FAST misses
 
@@ -118,4 +118,5 @@ A composite reference standard, defined before data collection, is the usual ans
 - Keihani S et al. AAST renal grading 2018 revisions (escholarship). https://escholarship.org/content/qt2v87x934/qt2v87x934.pdf
 - Rossaint R et al. European guideline 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/
 
+- Pelvic angioembolisation review (≈85% of pelvic fracture bleeding venous or bony). https://pmc.ncbi.nlm.nih.gov/articles/PMC5794236
 [← Management](./06-resuscitation-and-hemorrhage-control.md) · [Handbook index](./README.md) · [Next: Special populations →](./08-special-populations.md)

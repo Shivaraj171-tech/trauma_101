@@ -15,7 +15,7 @@ Two chest conditions cause **obstructive shock** that looks like bleeding (fast 
 
 And one is a hemorrhage source itself:
 
-| **Massive hemothorax** | Blood in the pleural space (from lung, chest wall or great vessels) | Chest drain; theatre if output is large ⚠ verify local thresholds (commonly quoted: > 1,500 mL immediately or > 200 mL/h for 2–4 h) |
+| **Massive hemothorax** | Blood in the pleural space (from lung, chest wall or great vessels) | Chest drain; urgent thoracotomy if initial drainage > 1,500 mL, or > 200 mL/h for 2–4 h with compromise or repeated transfusion (MSD Manual 2026; AAST teaching document uses 3 consecutive hours) |
 
 ## 5.2 Lung ultrasound signs: the vocabulary
 
@@ -118,4 +118,5 @@ In traumatic cardiac arrest, ultrasound is used to see whether there is **organi
 - StatPearls: FAST (NBK470479). https://www.ncbi.nlm.nih.gov/books/NBK470479/
 - Pneumothorax and hemothorax teaching images: The POCUS Atlas. https://www.thepocusatlas.com
 
+- MSD Manual Professional: Hemothorax (2026). https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/hemothorax
 [← eFAST technique](./04-efast-technique.md) · [Handbook index](./README.md) · [Next: Management →](./06-resuscitation-and-hemorrhage-control.md)

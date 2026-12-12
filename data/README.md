@@ -22,6 +22,7 @@ Structured, machine-readable versions of the clinical and project facts used in 
 | `european_guideline_2023_key_targets.csv` | Key numeric targets and actions from the 2023 European bleeding guideline |
 | `key_trials.csv` | CRASH-2, PROPPR, UK-REBOA, paediatric FAST RCT, Cochrane chest US, detection-volume and score studies |
 | `india_road_accidents_2023.csv` | MoRTH 2023 headline figures |
+| `data_dictionary_local_collection.csv` | 75-field data dictionary for local prospective collection (matches the CRF) |
 | `references.bib` | The 49 references from `notes/references.md` as BibTeX (`@misc`; complete the fields before use) |
 | `course_data.json` | All structured data embedded in the web course (`docs/index.html`) |
 

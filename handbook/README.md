@@ -30,6 +30,7 @@ A self-contained reference: anatomy, physiology, ultrasound physics, eFAST techn
 
 - **⚠ verify** marks a number or detail that varies between sources or that was not checked against a primary source. Check these before quoting them in a paper, proposal or protocol.
 - Doses and targets are quoted from the cited guideline (mostly the 2023 European guideline) for understanding, **not** as a treatment protocol.
+- ATLS 11th edition was released in 2025 (xABCDE, damage control resuscitation, permissive hypotension, less crystalloid); the ATLS manual itself is not freely available and was not checked line by line.
 - Figures and data were compiled in December 2026. Guidelines change; look for newer editions (ATLS, European guideline, AAST OIS, MoRTH annual report).
 
 ## What this cannot replace

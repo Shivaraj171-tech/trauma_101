@@ -62,7 +62,7 @@ Variants: **modified shock index** (HR / MAP); **age shock index** (age × SI) f
 | HR ≥ 120/min (ED arrival) | 1 |
 | Positive FAST | 1 |
 
-**≥ 2 → consider activating massive transfusion.** Simple, no labs. Reported to over-triage somewhat; sensitivity and specificity in the region of 75–90% depending on series ⚠ verify. **Note FAST is one of the four inputs — this is a direct route by which the project's output enters a clinical decision.**
+**≥ 2 → consider activating massive transfusion.** Simple, no labs. In the original 2009 single-centre study (596 patients), ABC ≥ 2 was 75% sensitive and 86% specific; a 2010 multicentre revalidation (1,604 patients) found sensitivity 75–90% and specificity 67–88% by centre. Other cohorts report lower sensitivity (e.g. 48% with 99% specificity). **Note FAST is one of the four inputs — this is a direct route by which the project's output enters a clinical decision.**
 
 ## 9.5 TASH score (Trauma Associated Severe Hemorrhage)
 

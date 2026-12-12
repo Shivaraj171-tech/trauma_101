@@ -41,7 +41,7 @@ Then: adjuncts (X-rays, catheter, gastric tube), secondary survey (head to toe),
 | Technique | Notes |
 |---|---|
 | Direct pressure | First, always |
-| **Tourniquet** | For life-threatening limb bleeding (European guideline Rec. 2, Grade 1B). Applied high and tight; time recorded; can be tolerated for about 2 hours ⚠ verify |
+| **Tourniquet** | For life-threatening limb bleeding (European guideline Rec. 2, Grade 1B). Applied high and tight; time recorded; use for under 2 hours has proven safe; beyond 2 hours the risk of ischaemic injury rises (review, PMC10662576) |
 | Wound packing with haemostatic gauze | Junctional areas (groin, axilla) |
 | **Pelvic binder** | For suspected pelvic fracture, applied over the **greater trochanters**; reduces pelvic volume and stabilises bone ends (Rec. 20) |
 | Splinting long-bone fractures | Traction splint for femur reduces bleeding and pain |
@@ -193,4 +193,5 @@ What clinicians watch to decide whether resuscitation is working:
 - ROTEM CA5 thresholds for ATC and MT (808 patients). https://pmc.ncbi.nlm.nih.gov/articles/PMC4374411
 - ABC score: MDCalc. https://www.mdcalc.com/calc/1228/abc-score-massive-transfusion
 
+- Tourniquet duration review. https://pmc.ncbi.nlm.nih.gov/articles/PMC10662576/
 [← Chest and heart](./05-thoracic-and-cardiac-ultrasound.md) · [Handbook index](./README.md) · [Next: Imaging and injury grading →](./07-imaging-and-injury-grading.md)

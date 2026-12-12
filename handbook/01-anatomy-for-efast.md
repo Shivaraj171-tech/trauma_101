@@ -116,7 +116,7 @@ Only items 2 (partly) and 3 are visible on eFAST. A robot and AI system that onl
 - **Pneumothorax:** air enters the pleural space and separates the layers. Ultrasound cannot see through air, so sliding disappears at that point.
 - **Hemothorax:** blood collects in the dependent part of the pleural space. Supine, this is posterior, so it is seen in the costophrenic angle just above the diaphragm on the RUQ and LUQ views.
 
-**Pericardium.** A tough fibrous sac with a serous lining around the heart, normally with about 15–50 mL of fluid ⚠ verify. Because the fibrous sac does not stretch quickly, **even a small volume of blood that collects fast can compress the heart (cardiac tamponade)**. Slowly accumulating effusions can be large without tamponade. Tamponade restricts filling of the right heart first, because it has the lowest pressures.
+**Pericardium.** A tough fibrous sac with a serous lining around the heart, normally with about 15–50 mL of fluid; a fast collection of only 150–200 mL can cause tamponade. Because the fibrous sac does not stretch quickly, **even a small volume of blood that collects fast can compress the heart (cardiac tamponade)**. Slowly accumulating effusions can be large without tamponade. Tamponade restricts filling of the right heart first, because it has the lowest pressures.
 
 **Diaphragm.** The dome-shaped muscle separating chest from abdomen. It moves with breathing (several centimetres in deep breathing), which moves the liver and spleen under the probe. This is relevant for robotic scanning: the target moves with respiration, and images taken at different phases of breathing look different.
 

@@ -112,7 +112,7 @@ Two on-screen indices from the output display standard:
 
 | Index | Meaning | Note |
 |---|---|---|
-| **Mechanical index (MI)** | Risk of mechanical (cavitation) effects; roughly peak rarefactional pressure ÷ √frequency | US FDA upper limit for most diagnostic applications is MI 1.9 ⚠ verify |
+| **Mechanical index (MI)** | Risk of mechanical (cavitation) effects; roughly peak rarefactional pressure ÷ √frequency | US FDA 510(k) Track 3 limits: MI 1.9 and derated I<sub>SPTA.3</sub> 720 mW/cm² (ophthalmic much lower; Health Canada uses the same values) |
 | **Thermal index (TI)** (TIS, TIB, TIC) | Ratio of output power to that needed to raise tissue temperature by 1 °C | Relevant for long dwell times, e.g. a robot holding a probe in one place, and for obstetric scans |
 
 **ALARA** ("as low as reasonably achievable"): use the lowest output and shortest time that gives a diagnostic image. International safety requirements for diagnostic ultrasound equipment are in **IEC 60601-2-37:2024** (edition 3.0). For a robot, this means: avoid unnecessary dwell in one spot, and log output settings.
@@ -140,4 +140,5 @@ These are the criteria a view-quality classifier (Module B1) needs to learn; the
 - Lichtenstein DA, Mezière GA. Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol. Chest 2008;134:117–125.
 - The POCUS Atlas (teaching images and clips). https://www.thepocusatlas.com
 
+- Health Canada, Guidelines for the safe use of diagnostic ultrasound. https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/radiation/guidelines-safe-use-diagnostic-ultrasound.html
 [← Physiology](./02-physiology-of-hemorrhage.md) · [Handbook index](./README.md) · [Next: eFAST technique →](./04-efast-technique.md)

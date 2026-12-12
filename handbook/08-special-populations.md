@@ -22,7 +22,7 @@ Detailed table: [`data/efast_mimics.csv`](../data/efast_mimics.csv).
 
 | System | Change | Consequence |
 |---|---|---|
-| Blood volume | Increases ~40–50% ⚠ verify | Large losses before signs; mother can compensate while the fetus is already under-perfused (uterine blood flow is sacrificed) |
+| Blood volume | Increases by about 30–50% (sources vary; red-cell mass rises less, hence dilutional anaemia) | Large losses before signs; mother can compensate while the fetus is already under-perfused (uterine blood flow is sacrificed) |
 | Heart rate | Rises by ~10–15 beats/min ⚠ verify | Tachycardia less specific |
 | Blood pressure | Falls in the 2nd trimester | "Low normal" may be normal |
 | Haemoglobin | Lower (dilutional anaemia) | Hb thresholds differ |
@@ -56,7 +56,7 @@ Reasons: the enlarged uterus displaces bowel and changes fluid pathways; the pel
 |---|---|
 | Blood volume | ~80 mL/kg |
 | Compensation | Strong vasoconstriction; BP maintained until late, then sudden collapse. **Tachycardia and poor perfusion are the early signs** |
-| Hypotension threshold (approx., 1–10 years) | SBP < 70 + (2 × age in years) mmHg ⚠ verify against current PALS/ATLS |
+| Hypotension threshold (approx., 1–10 years) | SBP < 70 + (2 × age in years) mmHg (PALS/ATLS definition; neonates < 60, infants < 70, > 10 years < 90) |
 | Heat loss | Large surface area relative to mass → rapid cooling |
 | Fluids and blood | Weight-based boluses (often 10–20 mL/kg crystalloid, 10 mL/kg blood) ⚠ verify local paediatric protocols |
 | Weight estimate | Length-based tapes (e.g. Broselow) |
@@ -145,4 +145,6 @@ Reversal agents and doses: Chapter 6, table 6.6 (European guideline Rec. 33–36
 - ATLS 11th edition chapters on trauma in pregnancy, paediatric trauma and geriatric trauma (book).
 - Yale paediatric FAST teaching video. https://medicine.yale.edu/media-player/fast-final-1/
 
+- AAFP, Trauma in pregnancy (2014). https://www.aafp.org/pubs/afp/issues/2014/1115/p717.html
+- PALS hypotension definitions (CHEMM, US HHS). https://chemm.hhs.gov/pals.htm
 [← Imaging and grading](./07-imaging-and-injury-grading.md) · [Handbook index](./README.md) · [Next: Scores →](./09-scores-and-calculators.md)

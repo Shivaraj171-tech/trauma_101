@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "trauma_101: Robotic and AI-assisted early hemorrhage assessment in trauma care - teaching material, figures, data and project documents"
+type: software
+authors:
+  - name: "trauma_101 project team"
+repository-code: "https://github.com/Shivaraj171-tech/trauma_101"
+keywords:
+  - trauma
+  - hemorrhage
+  - eFAST
+  - robotic ultrasound
+  - medical AI

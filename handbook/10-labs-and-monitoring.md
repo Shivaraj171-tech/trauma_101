@@ -110,8 +110,8 @@ These come from **heart–lung interaction** in **mechanically ventilated** pati
 
 | Index | Definition | Typical "fluid responsive" threshold |
 |---|---|---|
-| Pulse pressure variation (PPV) | (PPmax − PPmin) / mean PP over a breath | > 12–13% ⚠ verify |
-| Stroke volume variation (SVV) | Similar, using estimated stroke volume | > 10–12% ⚠ verify |
+| Pulse pressure variation (PPV) | (PPmax − PPmin) / mean PP over a breath | > 12–13% predicts response; a "grey zone" of roughly 9–13% (some studies 4–17%) is inconclusive |
+| Stroke volume variation (SVV) | Similar, using estimated stroke volume | about 10–12% (device-dependent; same validity conditions) |
 | Pleth variability index (PVI) | From PPG amplitude | Device-specific |
 
 **Conditions for validity:** controlled ventilation, tidal volume about 8 mL/kg or more, sinus rhythm, closed chest. Many trauma patients don't meet these conditions — a known limitation. **Compensatory reserve** methods (Chapter 2.7) aim to work in spontaneously breathing patients.
@@ -159,4 +159,6 @@ Deep learning models can learn features directly from waveform segments; the pub
 - Data-driven ROTEM and TEG algorithms for trauma hemorrhage. https://www.rdm.ox.ac.uk/publications/854579
 - VitalDB open dataset (waveforms). https://physionet.org/content/vitaldb/
 
+- Biais M et al. PPV grey zone in ventilated ICU patients. Crit Care 2014;18:587. https://link.springer.com/10.1186/s13054-014-0587-9
+- Yang X, Du B. PPV meta-analysis. Crit Care 2014. https://pmc.ncbi.nlm.nih.gov/articles/PMC4258282
 [← Scores](./09-scores-and-calculators.md) · [Handbook index](./README.md) · [Next: Engineering primer →](./11-engineering-primer.md)

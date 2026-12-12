@@ -1,0 +1,76 @@
+field,crf_section,type,units_or_values,required,description,notes
+study_id,A,string,site-assigned code,yes,Study participant code,No identifiers
+site_code,A,string,,yes,Recruiting site,
+consent_pathway,A,category,prospective|deferred|waiver,yes,Consent route approved by ethics committee,
+age_years,B,integer,years,yes,Age at injury,"Store age, not date of birth"
+sex,B,category,male|female|other|not_recorded,yes,,
+pregnant,B,category,yes|no|na|unknown,yes,Pregnancy status,From beta-hCG where tested
+weight_kg,B,number,kg,no,Measured or estimated weight,with weight_source
+weight_source,B,category,measured|estimated,no,,
+mechanism,B,category,rta_two_wheeler|rta_car|rta_pedestrian|rta_other|fall|assault_blunt|stab|gunshot|other,yes,Mechanism of injury,
+injury_type,B,category,blunt|penetrating|both,yes,,
+t_injury,B,datetime,shifted ISO 8601,no,Time of injury,Shift all times by one random per-patient offset
+t_arrival,B,datetime,shifted ISO 8601,yes,Arrival in ED,
+transfer_in,B,boolean,,yes,Transferred from another facility,
+prehosp_txa_time,B,datetime,shifted,no,Prehospital TXA time,
+med_beta_blocker,B,boolean,,yes,Regular beta-blocker,Confounder for Module C
+med_anticoagulant,B,category,none|vka|doac_xa|dabigatran|heparin|unknown,yes,,
+hr_arrival,C,integer,/min,yes,First ED heart rate,
+sbp_arrival,C,integer,mmHg,yes,First ED systolic BP,
+dbp_arrival,C,integer,mmHg,yes,First ED diastolic BP,
+rr_arrival,C,integer,/min,yes,,
+spo2_arrival,C,integer,%,yes,,
+temp_arrival,C,number,degC,no,Core temperature if available,
+gcs_e,C,integer,1-4,yes,,
+gcs_v,C,integer,1-5|T,yes,,
+gcs_m,C,integer,1-6,yes,,
+art_line_time,D,datetime,shifted,no,Arterial line placement time,
+waveform_file,D,string,path/ID,no,Exported monitor waveform file,"ABP, PPG, ECG at native rate"
+clock_offset_s,D,number,s,yes,"Offsets between monitor, scanner, robot clocks",Measured at start of each session
+exam_id,E,string,,yes,eFAST exam identifier,
+exam_time,E,datetime,shifted,yes,,
+exam_source,E,category,robot|human|both,yes,,
+win_pericardial,E,category,neg|pos|inadequate,yes,Bedside read,
+win_ruq,E,category,neg|pos|inadequate,yes,,
+win_luq,E,category,neg|pos|inadequate,yes,,
+win_pelvis,E,category,neg|pos|inadequate,yes,,
+win_chest_r,E,category,sliding|no_sliding|inadequate,yes,,
+win_chest_l,E,category,sliding|no_sliding|inadequate,yes,,
+exam_result,E,category,positive|negative|indeterminate,yes,Bedside overall,
+robot_stop,E,category,none|estop|clinician_stop|fault,yes (robot),Any stop during exam,Safety endpoint
+robot_exam_min,E,number,min,yes (robot),Duration of full robotic exam,
+pain_score,E,category,none|mild|moderate|severe,yes (robot),Patient-reported discomfort,
+lab_time,F,datetime,shifted,yes,Sample time,
+hb_gdl,F,number,g/dL,yes,,
+lactate_mmol,F,number,mmol/L,yes,,
+base_excess,F,number,mmol/L,yes,,
+ph,F,number,,no,,
+pt_ratio,F,number,,no,,
+fibrinogen_gl,F,number,g/L,no,,
+platelets,F,number,10^9/L,no,,
+ica_mmol,F,number,mmol/L,no,Ionised calcium,
+rbc_units_4h,G,integer,units,yes,Red cells within 4 h,Outcome label candidate
+rbc_units_24h,G,integer,units,yes,Red cells within 24 h,Massive transfusion definitions
+plasma_units_24h,G,integer,units,yes,,
+platelet_units_24h,G,integer,units,yes,,
+mtp_activated,G,boolean,,yes,,
+txa_time,G,datetime,shifted,no,,
+laparotomy_time,G,datetime,shifted,no,,
+laparotomy_findings,G,text,,no,Source and estimated free blood,
+angio_time,G,datetime,shifted,no,,
+chest_drain_output_ml,G,integer,mL,no,Initial output,
+reboa,G,category,none|zone1|zone3,no,,
+ct_time,H,datetime,shifted,no,,
+ct_hemoperitoneum,H,category,yes|no|na,no,,
+ct_extravasation,H,category,yes|no|na,no,,
+aast_spleen,H,integer,0-5,no,,
+aast_liver,H,integer,0-5,no,,
+aast_kidney,H,integer,0-5,no,,
+ref_hemoperitoneum,H,category,present|absent|undetermined,yes,Reference standard for fluid,Defined in protocol; independent of index test
+ref_sig_hemorrhage,H,category,yes|no,yes,Clinically significant hemorrhage,"Composite, pre-specified"
+iss,I,integer,0-75,yes,Injury Severity Score,Coded by trained coder
+niss,I,integer,0-75,no,,
+icu,I,boolean,,yes,,
+death_hospital,I,boolean,,yes,,
+death_hemorrhage,I,category,yes|no|unclear,yes,,
+adverse_event,I,text,,yes,Study-related adverse events,Report per ethics requirements

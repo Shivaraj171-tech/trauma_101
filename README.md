@@ -18,7 +18,7 @@ An ICMR-funded research project · teaching material, figures and research notes
 6. [Repository contents](#6-repository-contents)
 7. [Figures](#7-figures)
 
-**Start here:** [Knowledge base](knowledge/README.md) (10-chapter course) · [Handbook](handbook/README.md) (14-chapter deep reference) · [Project documents](project/README.md) (architecture, data, regulatory, validation) · [Data tables](data/README.md) (CSV/JSON/BibTeX) · [Interactive course](docs/index.html)
+**Start here:** [Knowledge base](knowledge/README.md) (10-chapter course) · [Handbook](handbook/README.md) (14-chapter deep reference) · [Project documents](project/README.md) (architecture, data, regulatory, validation) · [Data tables](data/README.md) (CSV/JSON/BibTeX) · [Open items](project/10-open-items.md) · [Interactive course](docs/index.html)
 
 ---
 
@@ -119,7 +119,8 @@ trauma_101/
 ├── docs/        Interactive course "Trauma hemorrhage for engineers" (10 lessons) + simulation video
 ├── figures/     Publication figures: SVG (editable) + PNG (3× resolution)
 ├── notes/       Research notes and reference list (49 sources)
-└── tools/       Scripts that generate the figures, data tables and Markdown chapters
+├── tools/       Figure, data and chapter generators; trauma_stats.py analysis toolkit
+└── tests/       Tests for the analysis toolkit (python3 tests/test_trauma_stats.py)
 ```
 
 **The course** (`docs/index.html`): why bleeding kills · shock physiology · recognising bleeding · the trauma team · ultrasound basics · the eFAST exam · decisions and treatment · clinical cases · where robotics and AI fit · resources and glossary. It includes an interactive eFAST explorer, a blood-loss monitor simulator, an ABC-score calculator and a simulated robotic eFAST cycle. To host it, enable GitHub Pages from the `/docs` folder.
@@ -155,10 +156,10 @@ All figures are original illustrations made for this project, schematic and not 
 pip install playwright && python3 -m playwright install chromium   # PNG export only
 python3 tools/gen_body5.py && python3 tools/make_figures.py && python3 tools/gen_circulation.py
 for f in tools/gen_fig*.py; do python3 "$f"; done          # animated figures 5-11
-python3 tools/embed_anim_figures.py && python3 tools/build_knowledge.py   # update course + chapters
+python3 tools/gen_explorer_scans.py && python3 tools/embed_anim_figures.py && python3 tools/build_knowledge.py   # course + chapters
 ```
 
 ---
 
 <sub><b>Disclaimer.</b> For research planning and teaching only; not clinical guidance. Figures quoted above come from published abstracts and summaries (full list in <a href="notes/references.md">notes/references.md</a>) and should be checked against the full texts before formal citation. Clinical content is pending review by the project's clinical co-investigators.<br>
-<b>Licence.</b> No licence has been chosen yet; until one is added, all rights are reserved by the repository owner.</sub>
+<b>Licence.</b> No licence has been chosen yet; until one is added, all rights are reserved by the repository owner (see <a href="project/10-open-items.md">open items</a>).</sub>

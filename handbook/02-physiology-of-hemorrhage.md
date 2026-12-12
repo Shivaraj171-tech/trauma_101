@@ -12,7 +12,7 @@
 | Adult woman | ~65 mL/kg ⚠ verify | ~4.5 L at 70 kg |
 | Child | ~80 mL/kg | 20 kg child: ~1.6 L |
 | Infant | ~80–90 mL/kg ⚠ verify | 5 kg infant: ~450 mL |
-| Pregnancy (late) | Increases by about 40–50% ⚠ verify | |
+| Pregnancy (late) | Increases by about 30–50% (sources vary) | |
 
 Use **ideal body weight**, not actual weight, in obese patients; fat is poorly perfused.
 
